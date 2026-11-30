@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 12:10">
+<yml_catalog date="2026-11-30 20:08">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -12713,7 +12713,8 @@
 					<![CDATA[июль 2021]]></param>
 			</offer>
 			<offer available="true" id="313639981">
-				<price>147</price>
+				<price>129</price>
+				<price_old>300</price_old>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636943</categoryId>
@@ -12754,7 +12755,8 @@
 					<![CDATA[1]]></param>
 			</offer>
 			<offer available="true" id="313640032">
-				<price>147</price>
+				<price>129</price>
+				<price_old>300</price_old>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636943</categoryId>
@@ -18627,7 +18629,7 @@
 			</offer>
 			<offer available="true" id="330228625">
 				<price>150</price>
-				<stock_quantity>20</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK21 (100) 146 см Белый (10021021068.100)</name>
@@ -26785,7 +26787,7 @@
 			</offer>
 			<offer available="true" id="332867653">
 				<price>160</price>
-				<stock_quantity>19</stock_quantity>
+				<stock_quantity>17</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Подростковые трусы-слипы для девочки Бемби TR31-100 146 см Белые (4823116403642)</name>
@@ -26830,7 +26832,7 @@
 			</offer>
 			<offer available="true" id="332867656">
 				<price>160</price>
-				<stock_quantity>41</stock_quantity>
+				<stock_quantity>39</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Подростковые трусы-слипы для девочки Бемби TR31-900 146 см Светло-розовые (4823116403765)</name>
@@ -64503,7 +64505,7 @@
 			</offer>
 			<offer available="true" id="401244081">
 				<price>600</price>
-				<stock_quantity>19</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби ГФ126 104 см Бежевый меланж (02126701739.GM0)</name>
@@ -64548,7 +64550,7 @@
 			</offer>
 			<offer available="true" id="401244084">
 				<price>600</price>
-				<stock_quantity>28</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби ГФ126 110 см Бежевый меланж (02126701740.GM0)</name>
@@ -64593,7 +64595,7 @@
 			</offer>
 			<offer available="true" id="401244087">
 				<price>600</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>54</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби ГФ126 116 см Бежевый меланж (02126701741.GM0)</name>
@@ -64638,7 +64640,7 @@
 			</offer>
 			<offer available="true" id="401244090">
 				<price>600</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>51</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби ГФ126 122 см Бежевый меланж (02126701742.GM0)</name>
@@ -64818,7 +64820,7 @@
 			</offer>
 			<offer available="true" id="401244102">
 				<price>720</price>
-				<stock_quantity>30</stock_quantity>
+				<stock_quantity>24</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф Бемби ГФ126 146 см Бежевый меланж (02126701768.GM0)</name>
@@ -64863,7 +64865,7 @@
 			</offer>
 			<offer available="true" id="401244105">
 				<price>790</price>
-				<stock_quantity>25</stock_quantity>
+				<stock_quantity>21</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф Бемби ГФ126 152 см Бежевый меланж (02126701770.GM0)</name>
@@ -64910,7 +64912,7 @@
 			</offer>
 			<offer available="true" id="401244108">
 				<price>790</price>
-				<stock_quantity>35</stock_quantity>
+				<stock_quantity>29</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф Бемби ГФ126 158 см Бежевый меланж (02126701771.GM0)</name>
@@ -65464,7 +65466,7 @@
 			</offer>
 			<offer available="true" id="403633014">
 				<price>2500</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4638271</categoryId>
 				<name>Детский зимний комплект (куртка + полукомбинезон) для девочки Бемби КС757 92 см Бежевый (06757703337.G00)</name>
@@ -104999,7 +105001,7 @@
 			</offer>
 			<offer available="true" id="440609168">
 				<price>740</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Детские леггинсы для девочки Бемби SHR845-Y00 116 см Черные (26845722241.Y00)</name>
@@ -105044,7 +105046,7 @@
 			</offer>
 			<offer available="true" id="440609195">
 				<price>740</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Детские леггинсы для девочки Бемби SHR845-Y00 122 см Черные (26845722242.Y00)</name>
@@ -105089,7 +105091,7 @@
 			</offer>
 			<offer available="true" id="440609231">
 				<price>900</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Детские леггинсы для девочки Бемби SHR845-Y00 128 см Черные (26845722243.Y00)</name>
@@ -105134,7 +105136,7 @@
 			</offer>
 			<offer available="true" id="440609255">
 				<price>900</price>
-				<stock_quantity>7</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Детские леггинсы для девочки Бемби SHR845-Y00 134 см Черные (26845722244.Y00)</name>
@@ -105179,7 +105181,7 @@
 			</offer>
 			<offer available="true" id="440609285">
 				<price>900</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>8</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые леггинсы для девочки Бемби SHR845-Y00 140 см Черные (26845722245.Y00)</name>
@@ -105224,7 +105226,7 @@
 			</offer>
 			<offer available="true" id="440609309">
 				<price>900</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые леггинсы для девочки Бемби SHR845-Y00 146 см Черные (26845722268.Y00)</name>
@@ -105269,7 +105271,7 @@
 			</offer>
 			<offer available="true" id="440609354">
 				<price>980</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые леггинсы для девочки Бемби SHR845-Y00 152 см Черные (26845722270.Y00)</name>
@@ -105314,7 +105316,7 @@
 			</offer>
 			<offer available="true" id="440609387">
 				<price>980</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые леггинсы для девочки Бемби SHR845-Y00 158 см Черные (26845722271.Y00)</name>
@@ -114984,7 +114986,7 @@
 			</offer>
 			<offer available="true" id="455479234">
 				<price>150</price>
-				<stock_quantity>7</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK21-Y00 146 см Черный (10021021068.Y00)</name>
@@ -123280,7 +123282,7 @@
 			</offer>
 			<offer available="true" id="459708959">
 				<price>570</price>
-				<stock_quantity>28</stock_quantity>
+				<stock_quantity>25</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби GF2-G02 116 см Бежевая (02002001741.G02)</name>
@@ -123405,7 +123407,7 @@
 			</offer>
 			<offer available="true" id="459708989">
 				<price>650</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби GF2-G02 128 см Бежевая (02002001743.G02)</name>
@@ -123864,7 +123866,7 @@
 			</offer>
 			<offer available="true" id="461141184">
 				<price>495</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 110 см Коричневый меланж (26289001240.HM0)</name>
@@ -123984,7 +123986,7 @@
 			</offer>
 			<offer available="true" id="461141194">
 				<price>495</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 122 см Коричневый меланж (26289001242.HM0)</name>
@@ -124027,7 +124029,7 @@
 			</offer>
 			<offer available="true" id="461141199">
 				<price>610</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 128 см Коричневый меланж (26289001243.HM0)</name>
@@ -124113,7 +124115,7 @@
 			</offer>
 			<offer available="true" id="461141209">
 				<price>610</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 140 см Коричневый меланж (26289001245.HM0)</name>
@@ -124156,7 +124158,7 @@
 			</offer>
 			<offer available="true" id="461141214">
 				<price>610</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>12</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 146 см Коричневый меланж (26289001268.HM0)</name>
@@ -135839,7 +135841,7 @@
 			</offer>
 			<offer available="true" id="93780866">
 				<price>560</price>
-				<stock_quantity>27</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Гольф школьный детский Бемби ГФ94-100 128 см Белый</name>
@@ -135883,7 +135885,7 @@
 			</offer>
 			<offer available="true" id="93780872">
 				<price>560</price>
-				<stock_quantity>23</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 134 см Белая (02094001144.100)</name>
@@ -135927,7 +135929,7 @@
 			</offer>
 			<offer available="true" id="93780878">
 				<price>560</price>
-				<stock_quantity>25</stock_quantity>
+				<stock_quantity>8</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф для мальчика Бемби ГФ94-100 140 см Белая (02094001145.100)</name>
