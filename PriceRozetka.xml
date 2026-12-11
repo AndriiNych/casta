@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 12:10">
+<yml_catalog date="2026-12-11 18:09">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -13112,7 +13112,7 @@
 			</offer>
 			<offer available="true" id="323466007">
 				<price>1600</price>
-				<stock_quantity>20</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635767</categoryId>
 				<name>Детский комплект (5 ед.) для новорожденных Бемби KP144-220 56 см Молочный (05144001130.220)</name>
@@ -70217,6 +70217,49 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
 					<![CDATA[ноябрь 2023]]></param>
 			</offer>
+			<offer available="true" id="405788955">
+				<price>650</price>
+				<stock_quantity>28</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4646072</categoryId>
+				<name>Детский теплый человечек для новорожденных мальчиков Бемби КБ214-201 62 см Молочный (03214702132.201)</name>
+				<name_ua>Дитячий теплий чоловічок для новонароджених хлопчиків Бембі КБ214-201 62 см Молочний (03214702132.201)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kb214(21)_01(201)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kb214(21)_01(201)b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский человечек от украинского бренда <strong>Бемби</strong> выполнен из мягкого и теплого флиса. Удобный крой не сковывает движений и дарит чувство комфорта. Утепленная модель отлично подойдет для ежедневной носки в холодное время года.</p> <p><strong>Детали:</strong></p> <ul> <li>Мягкий флис из 100% полиэстера</li> <li>Застегивается на молнию на всю длину</li> <li>Закрытые ножки</li> <li>Яркий принт по всей поверхности</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Машинная стирка при температуре 30&deg;C</li> <li>Не сушить в сушильной машине</li> <li>Не отбеливать</li> <li>Не подвергать химической чистке</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий чоловічок від українського бренду <strong>Бембі</strong> виконаний з м&#039;якого та теплого флісу. Зручний крій не сковує рухів та дарує почуття комфорту. Утеплена модель відмінно підійде для щоденного носіння в холодну пору року.</p> <p><strong>Деталі:</strong></p> <ul> <li>М&#039;який фліс зі 100% поліестеру</li> <li>Застібається на блискавку на всю довжину</li> <li>Закриті ніжки</li> <li>Яскравий принт по всій поверхні</li> </ul> <p><strong>Рекомендації щодо догляду:</strong></p> <ul> <li>Машинне прання за температури 30&deg;C</li> <li>Не сушити в сушильній машині</li> <li>Не відбілювати</li> <li>Не піддавати хімічному чищенню</li> </ul>]]></description_ua>
+				<article>03214702132.201</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1010395">
+					<![CDATA[Молочный]]></param>
+				<param name="Зріст" paramid="131587" valueid="1132087">
+					<![CDATA[62]]></param>
+				<param name="Стать" paramid="144168" valueid="1355352">
+					<![CDATA[Для мальчиков]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416472">
+					<![CDATA[3 месяца]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209300000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КБ214-201]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045012585]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+			</offer>
 			<offer available="true" id="405792225">
 				<price>650</price>
 				<stock_quantity>25</stock_quantity>
@@ -70255,6 +70298,49 @@
 					<![CDATA[Украина]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4824045012592]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+			</offer>
+			<offer available="true" id="405801321">
+				<price>650</price>
+				<stock_quantity>28</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4646072</categoryId>
+				<name>Детский теплый человечек для новорожденных мальчиков Бемби КБ214-201 74 см Молочный (03214702134.201)</name>
+				<name_ua>Дитячий теплий чоловічок для новонароджених хлопчиків Бембі КБ214-201 74 см Молочний (03214702134.201)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kb214(21)_01(201)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kb214(21)_01(201)b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский человечек от украинского бренда <strong>Бемби</strong> выполнен из мягкого и теплого флиса. Удобный крой не сковывает движений и дарит чувство комфорта. Утепленная модель отлично подойдет для ежедневной носки в холодное время года.</p> <p><strong>Детали:</strong></p> <ul> <li>Мягкий флис из 100% полиэстера</li> <li>Застегивается на молнию на всю длину</li> <li>Закрытые ножки</li> <li>Яркий принт по всей поверхности</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Машинная стирка при температуре 30&deg;C</li> <li>Не сушить в сушильной машине</li> <li>Не отбеливать</li> <li>Не подвергать химической чистке</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий чоловічок від українського бренду <strong>Бембі</strong> виконаний з м&#039;якого та теплого флісу. Зручний крій не сковує рухів та дарує почуття комфорту. Утеплена модель відмінно підійде для щоденного носіння в холодну пору року.</p> <p><strong>Деталі:</strong></p> <ul> <li>М&#039;який фліс зі 100% поліестеру</li> <li>Застібається на блискавку на всю довжину</li> <li>Закриті ніжки</li> <li>Яскравий принт по всій поверхні</li> </ul> <p><strong>Рекомендації щодо догляду:</strong></p> <ul> <li>Машинне прання за температури 30&deg;C</li> <li>Не сушити в сушильній машині</li> <li>Не відбілювати</li> <li>Не піддавати хімічному чищенню</li> </ul>]]></description_ua>
+				<article>03214702134.201</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1010395">
+					<![CDATA[Молочный]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013055">
+					<![CDATA[74]]></param>
+				<param name="Стать" paramid="144168" valueid="1355352">
+					<![CDATA[Для мальчиков]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416520">
+					<![CDATA[9 месяцев]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209300000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КБ214-201]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045012608]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
@@ -112451,6 +112537,52 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4723910">
 					<![CDATA[сентябрь 2024]]></param>
 			</offer>
+			<offer available="true" id="448293296">
+				<price>569</price>
+				<price_old>1117</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4637119</categoryId>
+				<name>Детское теплое худи для девочки Бемби DJ359-200 128 см Молочное (35359422243.200)</name>
+				<name_ua>Дитяче тепле худі для дівчинки Бембі DJ359-200 128 см Молочне (35359422243.200)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200).jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200)1a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200)1b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200)a_(1).jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200)1a_(1).jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj359(22)_01(200)1b_(1).jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детское теплое худи из коллекции <strong>Бемби</strong>. Модель отшита из комбинированного материала. Отличный вариант для повседневной носки в холодное время года. Сочетается со спортивными штанишками.</p><p><strong>Особенности</strong>:</p><ul><li>Большой вшитый капюшон на завязках.</li><li>Модель декорирована рисунком и надписью.</li><li>Рукава фонарики на эластичных манжетах.</li><li>Заниженная линия плеч.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Машинная стирка в холодной воде.</li><li>Не отбеливать.</li><li>Сушить в сушильной машине при низкой температуре.</li><li>Гладить теплым утюгом при необходимости.</li><li>Возможна химчистка.</li><li>Стирать с похожими цветами.</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитяче тепле худі з колекції <strong>Бембі</strong>. Модель відшита з комбінованого матеріалу. Відмінний варіант для повсякденного носіння в холодну пору року. Поєднується зі спортивними штанцями.</p><p><strong>Особливості</strong>:</p><ul><li>Великий вшитий капюшон на зав&#039;язках.</li><li>Модель декорована малюнком і написом.</li><li>Рукава ліхтарики на еластичних манжетах.</li><li>Занижена лінія плечей.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Машинне прання в холодній воді.</li><li>Не відбілювати.</li><li>Сушити в сушильній машині за низької температури.</li><li>Прасувати теплою праскою за необхідності.</li><li>Можлива хімчистка.</li><li>Прати зі схожими кольорами.</li></ul>]]></description_ua>
+				<article>35359422243.200</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1010395">
+					<![CDATA[Молочный]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013608">
+					<![CDATA[128]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416608">
+					<![CDATA[8 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[85% хлопок, 15% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[DJ359-200]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045036055]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[DJ359-200]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4723910">
+					<![CDATA[сентябрь 2024]]></param>
+			</offer>
 			<offer available="true" id="448293347">
 				<price>419</price>
 				<price_old>663</price_old>
@@ -115189,54 +115321,6 @@
 					<![CDATA[Интерлок]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4823116478220]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[GF94-100]]></param>
-				<param name="Кількість предметів" paramid="92802" valueid="475520">
-					<![CDATA[1]]></param>
-				<param name="Довжина рукава" paramid="105869" valueid="638464">
-					<![CDATA[С длинными рукавами]]></param>
-				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
-					<![CDATA[октябрь 2024]]></param>
-			</offer>
-			<offer available="true" id="455477499">
-				<price>420</price>
-				<stock_quantity>10</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4636535</categoryId>
-				<name>Детская водолазка-гольф Бемби GF94-100 98 см Белая (02094001138.100)</name>
-				<name_ua>Дитяча водолазка-гольф Бембі GF94-100 98 см Біла (02094001138.100)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)a.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)b.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)c.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Детская водолазка-гольф из коллекции <strong>Бемби</strong>. Модель отшита из ткани интерлок, в составе которой натуральный хлопок. Базовые оттенки дополнят любой стиль и будут сочетаться с другими вещами в гардеробе.</p><p><strong>Особенности</strong>:</p><ul><li>Модель средней длины.</li><li>Гольф прямого силуэта.</li><li>Высокий воротник-стойка защитит горло от холода и ветра.</li><li>Длинный рукав на манжете для дополнительного комфорта.</li><li>Манжеты и воротник с трикотажной резинкой.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Стирать в прохладной воде, не горячее 30-40℃.</li><li>Можно использовать как обычный стиральный порошок, так и жидкие моющие средства.</li><li>При стирке вручную нельзя сильно тереть, иначе можно испортить трикотажное полотно.</li><li>Выжимать изделие нужно очень бережно, не перекручивая его.</li></ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Дитяча водолазка-гольф із колекції <strong>Бембі</strong>. Модель відшита з тканини інтерлок, у складі якої натуральна бавовна. Базові відтінки доповнять будь-який стиль і поєднуватимуться з іншими речами в гардеробі.</p><p><strong>Особливості:</strong></p><ul><li>Модель середньої довжини.</li><li>Гольф прямого силуету.</li><li>Високий комір-стійка захистить горло від холоду та вітру.</li><li>Довгий рукав на манжеті для додаткового комфорту.</li><li>Манжети і комір з трикотажною гумкою.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Прати в холодній воді, не гарячіше 30-40℃.</li><li>Можна використовувати як звичайний пральний порошок, так і рідкі миючі засоби.</li><li>Під час прання вручну не можна сильно терти, інакше можна зіпсувати трикотажне полотно.</li><li>Вижимати виріб потрібно дуже дбайливо, не перекручуючи його.</li></ul>]]></description_ua>
-				<article>02094001138.100</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008176">
-					<![CDATA[Белый]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013216">
-					<![CDATA[98]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416568">
-					<![CDATA[3 года]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209200000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% хлопок]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[GF94-100]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Матеріал" paramid="131573" valueid="1236383">
-					<![CDATA[Интерлок]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4823116478237]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[GF94-100]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
@@ -134194,7 +134278,7 @@
 			</offer>
 			<offer available="true" id="507927969">
 				<price>170</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>27</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669777</categoryId>
 				<name>Детская повязка на голову для девочки Бемби GU114-200 44 Молочная (30114027417.200)</name>
@@ -136594,7 +136678,7 @@
 			</offer>
 			<offer available="true" id="93780848">
 				<price>470</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>27</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Гольф школьный детский Бемби ГФ94-100 110 см Белый</name>
@@ -136638,7 +136722,7 @@
 			</offer>
 			<offer available="true" id="93780854">
 				<price>470</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>38</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 116 см Белая (02094001141.100)</name>
@@ -136680,7 +136764,7 @@
 			</offer>
 			<offer available="true" id="93780860">
 				<price>470</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>38</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 122 см Белая (02094001142.100)</name>
@@ -136766,7 +136850,7 @@
 			</offer>
 			<offer available="true" id="93780872">
 				<price>560</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>36</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 134 см Белая (02094001144.100)</name>
@@ -136810,7 +136894,7 @@
 			</offer>
 			<offer available="true" id="93780878">
 				<price>560</price>
-				<stock_quantity>44</stock_quantity>
+				<stock_quantity>84</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф для мальчика Бемби ГФ94-100 140 см Белая (02094001145.100)</name>
@@ -136854,7 +136938,7 @@
 			</offer>
 			<offer available="true" id="93780884">
 				<price>560</price>
-				<stock_quantity>32</stock_quantity>
+				<stock_quantity>75</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Подростковая водолазка-гольф для мальчика Бемби ГФ94-100 146 см Белая (02094001168.100)</name>
