@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 20:09">
+<yml_catalog date="2026-12-12 12:09">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -5276,7 +5276,7 @@
 			</offer>
 			<offer available="true" id="260958196">
 				<price>495</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-YX1 104 см Черно-серый рисунок (ROZ6400025583)</name>
@@ -9714,7 +9714,7 @@
 			</offer>
 			<offer available="true" id="309767013">
 				<price>597</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637055</categoryId>
 				<name>Детская водолазка-гольф Бемби City collection GF117-400 128 см Голубая (02117006343.400)</name>
@@ -10872,7 +10872,7 @@
 			</offer>
 			<offer available="true" id="309768263">
 				<price>410</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
 				<name>Детская футболка для девочки Бемби City collection FB866-100 110 см (24866001040.100)</name>
@@ -10997,7 +10997,7 @@
 			</offer>
 			<offer available="true" id="309768318">
 				<price>410</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
 				<name>Детская футболка для девочки Бемби City collection FB866-100 122 см (24866001042.100)</name>
@@ -11767,7 +11767,7 @@
 			</offer>
 			<offer available="true" id="309768558">
 				<price>510</price>
-				<stock_quantity>40</stock_quantity>
+				<stock_quantity>41</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые лосины для девочки Бемби City collection SHR389-X00 146 см (26389021768.X00)</name>
@@ -11975,7 +11975,7 @@
 			<offer available="true" id="309768883">
 				<price>328</price>
 				<price_old>380</price_old>
-				<stock_quantity>16</stock_quantity>
+				<stock_quantity>17</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Детские леггинсы для девочки Бемби City collection SHR721-Y00 104 см (26721021039.Y00)</name>
@@ -12689,50 +12689,6 @@
 					<![CDATA[Шапка-бини]]></param>
 				<param name="Особливості моделі" paramid="251923" valueid="4270270">
 					<![CDATA[Трикотажные]]></param>
-			</offer>
-			<offer available="true" id="318923056">
-				<price>495</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4635623</categoryId>
-				<name>Детский боди-гольф для новорожденных Бемби BD27-XW0 68 см Серый/Светло-Серый (01027001733.XW0)</name>
-				<name_ua>Дитячий боді-гольф для новонароджених Бемби BD27-XW0 68 см Сірий/Світло-Сірий (01027001733.XW0)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/bd27(17)_08(xw0)a.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[Универсальный боди с длинным рукавом на манжете. Эластичный воротник - стойка с отворотом. Застегивается на плечике и снизу на кнопки.]]></description>
-				<description_ua>
-					<![CDATA[Універсальне боді з довгим рукавом на манжеті. Еластичний комір — стійка з закотом. Застібається на плічку та знизу на кнопки.]]></description_ua>
-				<article>01027001733.XW0</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008421">
-					<![CDATA[Белый]]></param>
-				<param name="Зріст" paramid="131587" valueid="1132095">
-					<![CDATA[68]]></param>
-				<param name="Стать" paramid="144168" valueid="1355352;1355336">
-					<![CDATA[Для мальчиков, Для девочек]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416496">
-					<![CDATA[6 месяцев]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209200000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% хлопок]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[BD27-XW0]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4823109691292]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[BD27-XW0]]></param>
-				<param name="Кількість предметів" paramid="92802" valueid="475520">
-					<![CDATA[1]]></param>
-				<param name="Довжина рукава" paramid="105869" valueid="638464">
-					<![CDATA[С длинными рукавами]]></param>
 			</offer>
 			<offer available="true" id="320126149">
 				<price>589</price>
@@ -13509,7 +13465,7 @@
 			</offer>
 			<offer available="true" id="324180907">
 				<price>260</price>
-				<stock_quantity>48</stock_quantity>
+				<stock_quantity>49</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Подростковая майка для мальчика Бемби MK7-100 158 см Белая (10007011271.100)</name>
@@ -14348,7 +14304,7 @@
 			</offer>
 			<offer available="true" id="330228259">
 				<price>290</price>
-				<stock_quantity>60</stock_quantity>
+				<stock_quantity>61</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668283</categoryId>
 				<name>Детский комплект белья (топ + трусы) для девочки Бемби KP266 (100) 134 см Белый (05266021044.100)</name>
@@ -14684,7 +14640,7 @@
 			</offer>
 			<offer available="true" id="330228292">
 				<price>280</price>
-				<stock_quantity>25</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668283</categoryId>
 				<name>Детский комплект белья (топ + трусы) для девочки Бемби KP267 (900) 116 см Светло-розовый (05267021041.900)</name>
@@ -16730,7 +16686,7 @@
 			</offer>
 			<offer available="true" id="330228505">
 				<price>160</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Детский топ для девочки Бемби MK20 (100) 116 см Белый (10020021041.100)</name>
@@ -16773,7 +16729,7 @@
 			</offer>
 			<offer available="true" id="330228508">
 				<price>160</price>
-				<stock_quantity>14</stock_quantity>
+				<stock_quantity>15</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Детский топ для девочки Бемби MK20 (900) 116 см Светло-розовый (10020021041.900)</name>
@@ -17619,7 +17575,7 @@
 			</offer>
 			<offer available="true" id="330228556">
 				<price>160</price>
-				<stock_quantity>16</stock_quantity>
+				<stock_quantity>17</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK20 (900) 146 см Светло-розовый (10020021068.900)</name>
@@ -17690,7 +17646,7 @@
 			</offer>
 			<offer available="true" id="330228562">
 				<price>165</price>
-				<stock_quantity>22</stock_quantity>
+				<stock_quantity>21</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK20 (100) 152 см Белый (10020021070.100)</name>
@@ -17733,7 +17689,7 @@
 			</offer>
 			<offer available="true" id="330228580">
 				<price>165</price>
-				<stock_quantity>27</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK20 (900) 152 см Светло-розовый (10020021070.900)</name>
@@ -18409,7 +18365,7 @@
 			</offer>
 			<offer available="true" id="330228631">
 				<price>160</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK21 (100) 152 см Белый (10021021070.100)</name>
@@ -18754,7 +18710,7 @@
 			</offer>
 			<offer available="true" id="330228922">
 				<price>205</price>
-				<stock_quantity>20</stock_quantity>
+				<stock_quantity>22</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби MK22 (100) 116 см Белая (10022021041.100)</name>
@@ -19839,7 +19795,7 @@
 			</offer>
 			<offer available="true" id="330229033">
 				<price>200</price>
-				<stock_quantity>50</stock_quantity>
+				<stock_quantity>51</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби MK23 (100) 92 см Белая (10023011037.100)</name>
@@ -20124,7 +20080,7 @@
 			</offer>
 			<offer available="true" id="330229060">
 				<price>200</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби MK23 (R00) 98 см Бирюзовая (10023011038.R00)</name>
@@ -20988,7 +20944,7 @@
 			</offer>
 			<offer available="true" id="330229138">
 				<price>240</price>
-				<stock_quantity>32</stock_quantity>
+				<stock_quantity>33</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби MK23 (Y00) 116 см Черная (10023011041.Y00)</name>
@@ -21182,7 +21138,7 @@
 			</offer>
 			<offer available="true" id="330229159">
 				<price>240</price>
-				<stock_quantity>31</stock_quantity>
+				<stock_quantity>32</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби MK23 (Y00) 122 см Черная (10023011042.Y00)</name>
@@ -21529,7 +21485,7 @@
 			</offer>
 			<offer available="true" id="330229195">
 				<price>290</price>
-				<stock_quantity>20</stock_quantity>
+				<stock_quantity>21</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби MK23 (Y00) 134 см Черная (10023011044.Y00)</name>
@@ -21691,7 +21647,7 @@
 			</offer>
 			<offer available="true" id="330229207">
 				<price>290</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Подростковая майка для мальчика Бемби MK23 (R00) 140 см Бирюзовая (10023011045.R00)</name>
@@ -21805,7 +21761,7 @@
 			</offer>
 			<offer available="true" id="330229213">
 				<price>290</price>
-				<stock_quantity>20</stock_quantity>
+				<stock_quantity>21</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Подростковая майка для мальчика Бемби MK23 (Y00) 140 см Черная (10023011045.Y00)</name>
@@ -22592,7 +22548,7 @@
 			</offer>
 			<offer available="true" id="330229267">
 				<price>315</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Подростковая майка для мальчика Бемби MK23 (Y00) 158 см Черная (10023011071.Y00)</name>
@@ -23824,7 +23780,7 @@
 			</offer>
 			<offer available="true" id="332867095">
 				<price>259</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668283</categoryId>
 				<name>Детский комплект белья (топ + трусы) для девочки Бемби KP264-B01 128 см Светло-желтый (05264021043.B01)</name>
@@ -24739,7 +24695,7 @@
 			</offer>
 			<offer available="true" id="332867344">
 				<price>165</price>
-				<stock_quantity>12</stock_quantity>
+				<stock_quantity>15</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Детские трусы-слипы для девочки Бемби TR 3-900 110 см Светло-розовые (4823116401778)</name>
@@ -25128,7 +25084,7 @@
 			</offer>
 			<offer available="true" id="332867542">
 				<price>180</price>
-				<stock_quantity>22</stock_quantity>
+				<stock_quantity>25</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Детские трусы-слипы для девочки Бемби TR 3-900 128 см Светло-розовые (4823116401808)</name>
@@ -25650,7 +25606,7 @@
 			</offer>
 			<offer available="true" id="332867605">
 				<price>150</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Детские трусы-слипы для девочки Бемби TR31-900 98 см Светло-розовые (4823116403680)</name>
@@ -26084,7 +26040,7 @@
 			</offer>
 			<offer available="true" id="332867638">
 				<price>160</price>
-				<stock_quantity>26</stock_quantity>
+				<stock_quantity>29</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Детские трусы-слипы для девочки Бемби TR31-100 134 см Белые (4823116403628)</name>
@@ -26490,7 +26446,7 @@
 			</offer>
 			<offer available="true" id="332867668">
 				<price>165</price>
-				<stock_quantity>45</stock_quantity>
+				<stock_quantity>48</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Подростковые трусы-слипы для девочки Бемби TR31-900 158 см Светло-розовые (4823116403789)</name>
@@ -27260,7 +27216,7 @@
 			</offer>
 			<offer available="true" id="332868715">
 				<price>150</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Детские трусы-слипы для девочки Бемби TR16-900 128 см Светло-розовые (4823116405479)</name>
@@ -28295,7 +28251,7 @@
 			</offer>
 			<offer available="true" id="336122587">
 				<price>310</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668283</categoryId>
 				<name>Подростковый комплект белья (топ + трусы) для девочки Бемби KP266-Y00 152 см Черный (05266021070.Y00)</name>
@@ -32262,7 +32218,7 @@
 			</offer>
 			<offer available="true" id="350594754">
 				<price>160</price>
-				<stock_quantity>48</stock_quantity>
+				<stock_quantity>51</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Подростковые трусы-шорты для девочки Бемби TR16-Y00 152 см Черные (4823116405592)</name>
@@ -32307,7 +32263,7 @@
 			</offer>
 			<offer available="true" id="350594757">
 				<price>160</price>
-				<stock_quantity>46</stock_quantity>
+				<stock_quantity>49</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Подростковые трусы-шорты для девочки Бемби TR16-Y00 158 см Черные (4823116405608)</name>
@@ -32787,6 +32743,53 @@
 					<![CDATA[Супрем]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4823116407541]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4313823">
+					<![CDATA[август 2022]]></param>
+			</offer>
+			<offer available="true" id="350594841">
+				<price>155</price>
+				<stock_quantity>3</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4668211</categoryId>
+				<name>Детские трусы-слипы для девочки Бемби TR25-L01 128 см Красные (4823116407671)</name>
+				<name_ua>Дитячі труси-сліпи для дівчинки Бемби TR25-L01 128 см Червоні (4823116407671)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/tr25(10)_01(l01)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/tr25(10)_01(l01)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/tr25(10)_02(l01)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/tr25(10)_02(l01)b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Трусики-слип на девочку из коллекции <strong>Бемби</strong>. Модель выполнена из качественного хлопчатобумажного материала супрем. Ткань представляет собой трикотажное полотно, которое идеально подходит для изготовления детской одежды и белья. Трикотаж отвечает всем гигиеническим и эксплуатационным свойствам. Благодаря тонкому и прочному материалу, белье для девочки легкое и приятное к телу.</p><p><strong>Особенности</strong>:</p><ul><li>Поверхность декорирована сплошным принтом в горошек, бантиками и кружевом.</li><li>Тонкая эластичная резинка-пояс.</li><li>Трусики средней посадки.</li><li>Все швы идеально прошиты.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Машинная стирка при температуре не выше 30℃.</li><li>Не отбеливать.</li><li>Не сушить в стиральной машине.</li><li>Не подвергать химической чистке.</li><li>Гладить при низкой температуре (не более 110℃).</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Трусики-сліп на дівчинку з колекції <strong>Бембі</strong>. Модель виконана з якісного бавовняного матеріалу супрем. Тканина являє собою трикотажне полотно, яке ідеально підходить для виготовлення дитячого одягу та білизни. Трикотаж відповідає всім гігієнічним і експлуатаційним властивостям. Завдяки тонкому і міцному матеріалу, білизна для дівчинки легка і приємна до тіла.</p><p><strong>Особливості</strong>:</p><ul><li>Поверхня декорована суцільним принтом у горошок, бантиками та мереживом.</li><li>Тонка еластична гумка-пояс.</li><li>Трусики середньої посадки.</li><li>Усі шви ідеально прошиті.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Машинне прання при температурі не вище 30℃.</li><li>Не вибілювати.</li><li>Не сушити в пральній машині.</li><li>Не піддавати хімічному чищенню.</li><li>Прасувати при низькій температурі (не більше 110℃).</li></ul>]]></description_ua>
+				<article>22025021043.L01</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008302">
+					<![CDATA[Красный]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013608">
+					<![CDATA[128]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416608">
+					<![CDATA[8 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% хлопок]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[TR25-L01]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1501800">
+					<![CDATA[Супрем]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4823116407671]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[TR25-L01]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 				<param name="Керування новою колекцією" paramid="248698" valueid="4313823">
@@ -36514,7 +36517,7 @@
 			</offer>
 			<offer available="true" id="350595264">
 				<price>205</price>
-				<stock_quantity>19</stock_quantity>
+				<stock_quantity>22</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 92 см Светло-голубые (4823109695108)</name>
@@ -36690,7 +36693,7 @@
 			</offer>
 			<offer available="true" id="350595282">
 				<price>205</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>14</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 98 см Светло-голубые (4823109695115)</name>
@@ -36911,7 +36914,7 @@
 			</offer>
 			<offer available="true" id="350595300">
 				<price>205</price>
-				<stock_quantity>15</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 104 см Светло-голубые (4823109695122)</name>
@@ -37134,7 +37137,7 @@
 			</offer>
 			<offer available="true" id="350595318">
 				<price>205</price>
-				<stock_quantity>25</stock_quantity>
+				<stock_quantity>28</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 110 см Светло-голубые (4823109695139)</name>
@@ -37359,7 +37362,7 @@
 			</offer>
 			<offer available="true" id="350595336">
 				<price>205</price>
-				<stock_quantity>13</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 116 см Светло-голубые (4823109695146)</name>
@@ -37582,7 +37585,7 @@
 			</offer>
 			<offer available="true" id="350595354">
 				<price>205</price>
-				<stock_quantity>13</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 122 см Светло-голубые (4823109695153)</name>
@@ -37891,7 +37894,7 @@
 			</offer>
 			<offer available="true" id="350595384">
 				<price>230</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-W00 134 см Светло-голубые (4823109695177)</name>
@@ -38067,7 +38070,7 @@
 			</offer>
 			<offer available="true" id="350595399">
 				<price>230</price>
-				<stock_quantity>13</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-W00 140 см Светло-голубые (4823109695184)</name>
@@ -38157,7 +38160,7 @@
 			</offer>
 			<offer available="true" id="350595414">
 				<price>230</price>
-				<stock_quantity>23</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-R00 146 см Бирюзовые (4823109695313)</name>
@@ -38200,7 +38203,7 @@
 			</offer>
 			<offer available="true" id="350595417">
 				<price>230</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>20</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-W00 146 см Светло-голубые (4823109695191)</name>
@@ -38378,7 +38381,7 @@
 			</offer>
 			<offer available="true" id="350595432">
 				<price>245</price>
-				<stock_quantity>12</stock_quantity>
+				<stock_quantity>15</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-W00 152 см Светло-голубые (4823109695207)</name>
@@ -38423,7 +38426,7 @@
 			</offer>
 			<offer available="true" id="350595435">
 				<price>245</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-400 158 см Голубые (4823109694859)</name>
@@ -38468,7 +38471,7 @@
 			</offer>
 			<offer available="true" id="350595441">
 				<price>245</price>
-				<stock_quantity>15</stock_quantity>
+				<stock_quantity>20</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-R00 158 см Бирюзовые (4823109695337)</name>
@@ -38511,7 +38514,7 @@
 			</offer>
 			<offer available="true" id="350595444">
 				<price>245</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Подростковые трусы-боксеры для мальчика Бемби TR46-W00 158 см Светло-голубые (4823109695214)</name>
@@ -40057,7 +40060,7 @@
 			<offer available="true" id="351258891">
 				<price>749</price>
 				<price_old>1195</price_old>
-				<stock_quantity>28</stock_quantity>
+				<stock_quantity>29</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636215</categoryId>
 				<name>Детские брюки для мальчика Бемби ШР780-800 116 см Синие (4823116462700)</name>
@@ -40099,7 +40102,7 @@
 			<offer available="true" id="351258897">
 				<price>749</price>
 				<price_old>1195</price_old>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636215</categoryId>
 				<name>Детские брюки для мальчика Бемби ШР780-800 122 см Синие (4823116462717)</name>
@@ -40804,7 +40807,7 @@
 			<offer available="true" id="352033971">
 				<price>629</price>
 				<price_old>818</price_old>
-				<stock_quantity>5</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636231</categoryId>
 				<name>Детские джинсы на резинке для мальчика Бемби SHR789-800 98 см Синие (4823116453678)</name>
@@ -41639,7 +41642,7 @@
 			</offer>
 			<offer available="true" id="360384861">
 				<price>425</price>
-				<stock_quantity>39</stock_quantity>
+				<stock_quantity>41</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Детское теплое боди для новорожденных девочек Бемби БД59 01059101534.20A 74 см (4823116465350)</name>
@@ -42437,6 +42440,52 @@
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 			</offer>
+			<offer available="true" id="361513419">
+				<price>499</price>
+				<price_old>860</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636559</categoryId>
+				<name>Детский теплый свитшот для мальчика Бемби ДЖ337-800 116 см Синий (4823116468320)</name>
+				<name_ua>Дитячий теплий світшот для хлопчика Бембі ДЖ337-800 116 см Синій (4823116468320)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)d.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский утепленный свитшот на мальчика от <strong>Бемби</strong>. Модель выполнена из материала трикотажа, в состав которого хлопок и полиэстер. Отличный вариант на каждый день. Сочетается с любым низом.</p><p><strong>Особенности</strong>:</p><ul><li>Декорирован спереди яркой надписью.</li><li>Свитшот трикотажный, с флисовым утепленим для холодной поры.</li><li>Модель свободного кроя, имеет удлиненное плечо.</li><li>Манжеты и горловина с резинкой для лучшей посадки.</li><li>Из комбинированных высококачественных материалов.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Стирка в стиральной машине 40℃.</li><li>Не гладьте графические элементы.</li><li>Не подвергать химической чистке.</li><li>Стирать, вывернув наизнанку.</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий утеплений світшот на хлопчика від <strong>Бембі</strong>. Модель виконана з матеріалу трикотажу, до складу якого входить бавовна та поліестер. Відмінний варіант на кожен день. Поєднується з будь-яким низом.</p><p><strong>Особливості</strong>:</p><ul><li>Декорований спереду яскравим написом.</li><li>Світшот трикотажний, з флісовим утепленням для холодної пори.</li><li>Модель вільного крою, має подовжене плече.</li><li>Манжети і горловина з гумкою для кращої посадки.</li><li>З комбінованих високоякісних матеріалів.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Прання у пральній машині 40℃.</li><li>Не прасуйте графічні елементи.</li><li>Не піддавати хімічному чищенню.</li><li>Прати, вивернувши навиворіт.</li></ul>]]></description_ua>
+				<article>35337402241.800</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008190">
+					<![CDATA[Синий]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013636">
+					<![CDATA[116]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416592">
+					<![CDATA[6 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[60% хлопок, 40% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[ДЖ337-800]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1010507">
+					<![CDATA[Трикотаж]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4823116468320]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[ДЖ337-800]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+			</offer>
 			<offer available="true" id="361513587">
 				<price>599</price>
 				<price_old>1010</price_old>
@@ -42587,6 +42636,52 @@
 					<![CDATA[Трикотаж]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4823116468375]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[ДЖ337-800]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+			</offer>
+			<offer available="true" id="361513641">
+				<price>679</price>
+				<price_old>1135</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636559</categoryId>
+				<name>Подростковый теплый свитшот для мальчика Бемби ДЖ337-800 152 см Синий (4823116468382)</name>
+				<name_ua>Підлітковий теплий світшот для хлопчика Бембі ДЖ337-800 152 см Синій (4823116468382)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(800)d.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский утепленный свитшот на мальчика от <strong>Бемби</strong>. Модель выполнена из материала трикотажа, в состав которого хлопок и полиэстер. Отличный вариант на каждый день. Сочетается с любым низом.</p><p><strong>Особенности</strong>:</p><ul><li>Декорирован спереди яркой надписью.</li><li>Свитшот трикотажный, с флисовым утепленим для холодной поры.</li><li>Модель свободного кроя, имеет удлиненное плечо.</li><li>Манжеты и горловина с резинкой для лучшей посадки.</li><li>Из комбинированных высококачественных материалов.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Стирка в стиральной машине 40℃.</li><li>Не гладьте графические элементы.</li><li>Не подвергать химической чистке.</li><li>Стирать, вывернув наизнанку.</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий утеплений світшот на хлопчика від <strong>Бембі</strong>. Модель виконана з матеріалу трикотажу, до складу якого входить бавовна та поліестер. Відмінний варіант на кожен день. Поєднується з будь-яким низом.</p><p><strong>Особливості</strong>:</p><ul><li>Декорований спереду яскравим написом.</li><li>Світшот трикотажний, з флісовим утепленням для холодної пори.</li><li>Модель вільного крою, має подовжене плече.</li><li>Манжети і горловина з гумкою для кращої посадки.</li><li>З комбінованих високоякісних матеріалів.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Прання у пральній машині 40℃.</li><li>Не прасуйте графічні елементи.</li><li>Не піддавати хімічному чищенню.</li><li>Прати, вивернувши навиворіт.</li></ul>]]></description_ua>
+				<article>35337402270.800</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008190">
+					<![CDATA[Синий]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013433">
+					<![CDATA[152]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416640">
+					<![CDATA[12 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[60% хлопок, 40% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[ДЖ337-800]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1010507">
+					<![CDATA[Трикотаж]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4823116468382]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[ДЖ337-800]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
@@ -43907,7 +44002,7 @@
 			</offer>
 			<offer available="true" id="363518217">
 				<price>130</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Трусики Бемби ТР40-Y00 122 см (22040021042.Y00)</name>
@@ -44794,7 +44889,7 @@
 			</offer>
 			<offer available="true" id="363518532">
 				<price>220</price>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>14</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби ТР42-400 122 см (22042011042.400)</name>
@@ -44880,7 +44975,7 @@
 			</offer>
 			<offer available="true" id="363518577">
 				<price>250</price>
-				<stock_quantity>9</stock_quantity>
+				<stock_quantity>12</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби ТР42-400 128 см (22042011043.400)</name>
@@ -46325,7 +46420,7 @@
 			</offer>
 			<offer available="true" id="363519711">
 				<price>190</price>
-				<stock_quantity>15</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК26-100 92 см (10026021037.100)</name>
@@ -46366,7 +46461,7 @@
 			</offer>
 			<offer available="true" id="363519729">
 				<price>190</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК26-900 92 см (10026021037.900)</name>
@@ -46769,7 +46864,7 @@
 			</offer>
 			<offer available="true" id="363519768">
 				<price>225</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК26-900 116 см (10026021041.900)</name>
@@ -46896,7 +46991,7 @@
 			</offer>
 			<offer available="true" id="363519774">
 				<price>225</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК26-100 122 см (10026021042.100)</name>
@@ -47913,7 +48008,7 @@
 			<offer available="true" id="365284251">
 				<price>469</price>
 				<price_old>699</price_old>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637111</categoryId>
 				<name>Детская флисовая толстовка Бемби КФ226-200 128 см Молочная (07226702143.200)</name>
@@ -47997,7 +48092,7 @@
 			<offer available="true" id="365284287">
 				<price>469</price>
 				<price_old>699</price_old>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637111</categoryId>
 				<name>Подростковая флисовая толстовка Бемби КФ226-200 146 см Молочная (07226702168.200)</name>
@@ -48177,7 +48272,7 @@
 			<offer available="true" id="365412813">
 				<price>319</price>
 				<price_old>479</price_old>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Детский теплый свитшот для мальчика Бемби ДЖ341-Y00 110 см Черный (35341702140.Y00)</name>
@@ -48223,7 +48318,7 @@
 			<offer available="true" id="365412816">
 				<price>319</price>
 				<price_old>479</price_old>
-				<stock_quantity>21</stock_quantity>
+				<stock_quantity>22</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Детский теплый свитшот для мальчика Бемби ДЖ341-Y00 116 см Черный (35341702141.Y00)</name>
@@ -48407,7 +48502,7 @@
 			<offer available="true" id="365412828">
 				<price>369</price>
 				<price_old>559</price_old>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот для мальчика Бемби ДЖ341-Y00 140 см Черный (35341702145.Y00)</name>
@@ -48499,7 +48594,7 @@
 			<offer available="true" id="365412834">
 				<price>399</price>
 				<price_old>599</price_old>
-				<stock_quantity>5</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот для мальчика Бемби ДЖ341-Y00 152 см Черный (35341702170.Y00)</name>
@@ -48545,7 +48640,7 @@
 			<offer available="true" id="365412837">
 				<price>399</price>
 				<price_old>599</price_old>
-				<stock_quantity>5</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот для мальчика Бемби ДЖ341-Y00 158 см Черный (35341702171.Y00)</name>
@@ -48591,7 +48686,7 @@
 			<offer available="true" id="365412876">
 				<price>319</price>
 				<price_old>479</price_old>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Детский теплый свитшот для мальчика Бемби ДЖ341-G00 116 см Бежевый (35341702141.G00)</name>
@@ -48729,7 +48824,7 @@
 			<offer available="true" id="365412894">
 				<price>399</price>
 				<price_old>599</price_old>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот для мальчика Бемби ДЖ341-G00 152 см Бежевый (35341702170.G00)</name>
@@ -48771,6 +48866,50 @@
 					<![CDATA[ДЖ341-G00]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
+			</offer>
+			<offer available="true" id="365412918">
+				<price>369</price>
+				<price_old>559</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4637103</categoryId>
+				<name>Подростковый теплый свитшот для девочки Бемби ДЖ341-700 146 см Малиновый (35341702168.700)</name>
+				<name_ua>Підлітковий теплий світшот для дівчинки Бембі ДЖ341-700 146 см Малиновий (35341702168.700)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj341(21)_02(700)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj341(21)_02(700)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj341(21)_02(700)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj341(21)_02(700)d.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[Флисовый свитшот на молнии до середины груди, без капюшона.]]></description>
+				<description_ua>
+					<![CDATA[<p>Флісовий світшот на блискавці до середини грудей, без капюшона.</p>]]></description_ua>
+				<article>35341702168.700</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1010458">
+					<![CDATA[Малиновый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013111">
+					<![CDATA[146]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416632">
+					<![CDATA[11 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[ДЖ341-700]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1177535">
+					<![CDATA[Флис]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[2000000004389]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[ДЖ341-700]]></param>
 			</offer>
 			<offer available="true" id="365412921">
 				<price>399</price>
@@ -64144,7 +64283,7 @@
 			</offer>
 			<offer available="true" id="398464314">
 				<price>595</price>
-				<stock_quantity>29</stock_quantity>
+				<stock_quantity>30</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский человечек для новорожденных девочек Бемби КБ4 50 см Светло-розовый (03004001124.90F)</name>
@@ -64219,7 +64358,7 @@
 			</offer>
 			<offer available="true" id="398464317">
 				<price>595</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>11</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский человечек для новорожденных Бемби КБ4 50 см Светло-желтый (03004001124.B0F)</name>
@@ -64369,7 +64508,7 @@
 			</offer>
 			<offer available="true" id="398464341">
 				<price>520</price>
-				<stock_quantity>44</stock_quantity>
+				<stock_quantity>46</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский человечек для новорожденных мальчиков Бемби КБ122 62 см Светло-голубой (03122001132.A0F)</name>
@@ -64460,7 +64599,7 @@
 			</offer>
 			<offer available="true" id="398464347">
 				<price>520</price>
-				<stock_quantity>41</stock_quantity>
+				<stock_quantity>43</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский человечек для новорожденных мальчиков Бемби КБ122 68 см Светло-голубой (03122001133.A0F)</name>
@@ -64746,7 +64885,7 @@
 			</offer>
 			<offer available="true" id="398464386">
 				<price>275</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635895</categoryId>
 				<name>Детские теплые ползунки для новорожденных Бемби ПЗ13 62 см Молочный (16013001532.201)</name>
@@ -65015,7 +65154,7 @@
 			</offer>
 			<offer available="true" id="401244090">
 				<price>600</price>
-				<stock_quantity>25</stock_quantity>
+				<stock_quantity>27</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби ГФ126 122 см Бежевый меланж (02126701742.GM0)</name>
@@ -65794,7 +65933,7 @@
 			</offer>
 			<offer available="true" id="401244438">
 				<price>495</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби ШР289 104 см Серый/Полоска (26289001239.X02)</name>
@@ -66322,7 +66461,7 @@
 			</offer>
 			<offer available="true" id="403634823">
 				<price>650</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский теплый флисовый человечек для новорожденных мальчиков Бемби КБ214 62 см Синий (03214702132.800)</name>
@@ -66410,7 +66549,7 @@
 			</offer>
 			<offer available="true" id="403635009">
 				<price>650</price>
-				<stock_quantity>15</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4646072</categoryId>
 				<name>Детский теплый флисовый человечек для новорожденных мальчиков Бемби КБ214 74 см Синий (03214702134.800)</name>
@@ -66541,10 +66680,53 @@
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[Новогодний ДЖ337-705]]></param>
 			</offer>
+			<offer available="true" id="404104077">
+				<price>499</price>
+				<price_old>860</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4637103</categoryId>
+				<name>Детский теплый свитшот Бемби Новогодний ДЖ337-705 122 см Малиновый (35337402242.705)</name>
+				<name_ua>Дитячий теплий світшот Бембі Новорічний ДЖ337-705 122 см Малиновий (35337402242.705)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(705)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(705)1a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/dj337(22)_02(705)1b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский утепленный свитшот от украинского бренда <strong>Бемби</strong> согреет вашего ребенка и подарит праздничное настроение. Стильная модель выполнена из мягкого и теплого материала. Удобный крой не сковывает движений и дарит чувство комфорта.</p> <p><strong>Детали:</strong></p> <ul> <li>85% хлопок, 15% полиэстер</li> <li>Ткань с легким начесом</li> <li>Круглый вырез горловины</li> <li>Ребристые манжеты, низ и горловина</li> <li>Тематический принт</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Машинная стирка в деликатном режиме</li> <li>Не сушить в сушильной машине</li> <li>Не отбеливать</li> <li>Не подвергать химической чистке</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий утеплений світшот від українського бренду <strong>Бембі</strong> зігріє вашу дитину та подарує святковий настрій. Стильна модель виконана з м&#039;якого та теплого матеріалу. Зручний крій не сковує рухів та дарує почуття комфорту.</p> <p><strong>Деталі:</strong></p> <ul> <li>85% бавовна, 15% поліестер</li> <li>Тканина з легким начісом</li> <li>Круглий виріз горловини</li> <li>Ребристі манжети, низ та горловина</li> <li>Тематичний принт</li> </ul> <p><strong>Рекомендації по догляду:</strong></p> <ul> <li>Машинне прання в делікатному режимі</li> <li>Не сушити в сушильній машині</li> <li>Не відбілювати</li> <li>Не піддавати хімічному чищенню</li> </ul>]]></description_ua>
+				<article>35337402242.705</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1010458">
+					<![CDATA[Малиновый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013160">
+					<![CDATA[122]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416600">
+					<![CDATA[7 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209300000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[85% хлопок, 15% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[ДЖ337-705]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1010507">
+					<![CDATA[Трикотаж]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045009240]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[Новогодний ДЖ337-705]]></param>
+			</offer>
 			<offer available="true" id="404104095">
 				<price>599</price>
 				<price_old>1010</price_old>
-				<stock_quantity>9</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
 				<name>Детский теплый свитшот Бемби Новогодний ДЖ337-705 128 см Малиновый (35337402243.705)</name>
@@ -66587,7 +66769,7 @@
 			<offer available="true" id="404104107">
 				<price>599</price>
 				<price_old>1010</price_old>
-				<stock_quantity>6</stock_quantity>
+				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
 				<name>Подростковый теплый свитшот Бемби Новогодний ДЖ337-705 140 см Малиновый (35337402245.705)</name>
@@ -66675,7 +66857,7 @@
 			<offer available="true" id="404105166">
 				<price>589</price>
 				<price_old>985</price_old>
-				<stock_quantity>5</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
 				<name>Подростковый свитшот Бемби Новогодний ДЖ350-205 158 см Молочный (35350406671.205)</name>
@@ -66720,7 +66902,7 @@
 			<offer available="true" id="404105286">
 				<price>589</price>
 				<price_old>985</price_old>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот новогодний Бемби ДЖ350-806 158 см Синий (35350406671.806)</name>
@@ -66767,7 +66949,7 @@
 			<offer available="true" id="404106810">
 				<price>599</price>
 				<price_old>1010</price_old>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Подростковый теплый свитшот новогодний Бемби ДЖ337-Y05 146 см Черный (35337402268.Y05)</name>
@@ -69553,86 +69735,6 @@
 				<param name="Вид" paramid="223602" valueid="5159554">
 					<![CDATA[Пальто]]></param>
 			</offer>
-			<offer available="true" id="404751015">
-				<price>1921</price>
-				<price_old>2989</price_old>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4636303</categoryId>
-				<name>Подростковое зимнее стеганое пальто для мальчика Бемби КТ311 146 см Черное (33311513368.Y00)</name>
-				<name_ua>Підліткове зимове стьобане пальто для хлопчика Бембі КТ311 146 см Чорне (33311513368.Y00)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)11a.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)11b.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)c.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)d.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)e1.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)f.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)g.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_01(y00)h.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Зимняя куртка для мальчиков <strong>Бемби</strong> выполнена из водоотталкивающей плащевки. В качестве утеплителя используется Comforcold и флисовая подкладка внутри — Comforlight. Универсальная модель подходит для любого стиля гардероба.</p>
-<p><strong>Особенности</strong>:</p>
-<ul>
-<li>Верх изготовлен из практичного полиэстера.</li>
-<li>Куртка с глубоким капюшоном, защищающим от ветра и осадков.</li>
-<li>Карманы для рук и различных мелочей.</li>
-<li>Застегивается на молнию по всей длине.</li>
-</ul>
-<p><strong>Рекомендации по уходу:</strong></p>
-<ul>
-<li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li>
-<li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li>
-<li>Отжим на низких оборотах.</li>
-<li>Не сушить в сушильной машине.</li>
-</ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Зимова куртка для хлопчиків <strong>Бембі</strong> виконана з водовідштовхувальної плащової тканини. В якості утеплювача використовується Comforcold і флісова підкладка всередині ─ Comforlight. Універсальна модель підходить для будь-якого стилю гардероба.</p>
-<p><strong>Особливості:</strong></p>
-<ul>
-<li>Верх виконаний із практичного поліестеру.</li>
-<li>Куртка з глибоким капюшоном, який захищає від вітру та опадів.</li>
-<li>Кишені для рук і різних дрібниць.</li>
-<li>Застібається на блискавку по всій довжині.</li>
-</ul>
-<p><strong>Рекомендації щодо догляду:</strong></p>
-<ul>
-<li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li>
-<li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li>
-<li>Віджимання на низьких оборотах.</li>
-<li>Не сушити у сушильній машині.</li>
-</ul>]]></description_ua>
-				<article>33311513368.Y00</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008470">
-					<![CDATA[Черный]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013111">
-					<![CDATA[146]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416632">
-					<![CDATA[11 лет]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209200000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% полиэстер]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[КТ311-Y00]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
-					<![CDATA[Хлопок, Плащевка]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4824045011533]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[КТ311]]></param>
-				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
-					<![CDATA[ноябрь 2023]]></param>
-				<param name="Вид" paramid="223602" valueid="5159554">
-					<![CDATA[Пальто]]></param>
-			</offer>
 			<offer available="true" id="404751024">
 				<price>2030</price>
 				<price_old>3115</price_old>
@@ -71058,7 +71160,7 @@
 			</offer>
 			<offer available="true" id="408832860">
 				<price>320</price>
-				<stock_quantity>7</stock_quantity>
+				<stock_quantity>8</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635911</categoryId>
 				<name>Детская распашонка для новорожденных Бемби RP7-A0F 56 см Светло-голубые (18007001130.A0F)</name>
@@ -75953,6 +76055,52 @@
 					<![CDATA[4824045025400]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[FB979-V00]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4614846">
+					<![CDATA[март 2024]]></param>
+			</offer>
+			<offer available="true" id="420207594">
+				<price>269</price>
+				<price_old>399</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636407</categoryId>
+				<name>Подростковая футболка для мальчика Бемби FB979-H00 158 см Коричневая (24979311071.H00)</name>
+				<name_ua>Підліткова футболка для хлопчика Бембі FB979-H00 158 см Коричнева (24979311071.H00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/fb979(10)_01(h00)1a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/fb979(10)_01(h00)1b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Футболка от украинского бренда <strong>Бемби</strong> &mdash; это стильный, удобный и качественный элемент гардероба на каждый день. Удобный крой не сковывает движений, а мягкая ткань дарит чувство комфорта. Практичная модель отлично подойдет для создания стильного повседневного образа.</p> <p><strong>Детали:</strong></p> <ul> <li>Состав:&nbsp;95% хлопок, 5% эластан</li> <li>Легкая и дышащая ткань супрем</li> <li>Круглый вырез горловины</li> <li>Качественный принт выдерживает многократную стирку</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Машинная стирка при температуре 30&deg;C</li> <li>Не сушить в сушильной машине</li> <li>Не отбеливать</li> <li>Не подвергать химической чистке</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Футболка від українського бренду <strong>Бембі</strong> - це стильний, зручний і якісний елемент гардероба на кожен день. Зручний крій не сковує рухів, а м&#039;яка тканина дарує відчуття комфорту. Практична модель відмінно підійде для створення стильного повсякденного образу.</p> <p><strong>Деталі:</strong></p> <ul> <li>Склад: 95% бавовна, 5% еластан</li> <li>Легка і дихаюча тканина супрем</li> <li>Круглий виріз горловини</li> <li>Якісний принт витримує багаторазове прання</li> </ul> <p><strong>Рекомендації з догляду:</strong></p> <ul> <li>Машинне прання за температури 30&deg;C</li> <li>Не сушити в сушильній машині</li> <li>Не вибілювати</li> <li>Не піддавати хімічному чищенню</li> </ul>]]></description_ua>
+				<article>24979311071.H00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008435">
+					<![CDATA[Коричневый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013475">
+					<![CDATA[158]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416648">
+					<![CDATA[13 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[95% хлопок, 5% эластан]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[FB979-H00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1501800">
+					<![CDATA[Супрем]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045025318]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[FB979-H00]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 				<param name="Керування новою колекцією" paramid="248698" valueid="4614846">
@@ -96955,7 +97103,7 @@
 			</offer>
 			<offer available="true" id="425540811">
 				<price>410</price>
-				<stock_quantity>6</stock_quantity>
+				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Детское боди для новорожденных мальчиков Бемби BD202-A0F 50см Светло-голубое (01202701124.A0F)</name>
@@ -97123,7 +97271,7 @@
 			</offer>
 			<offer available="true" id="425541774">
 				<price>320</price>
-				<stock_quantity>52</stock_quantity>
+				<stock_quantity>54</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635911</categoryId>
 				<name>Детская распашонка для новорожденных Бемби RP7-B0F 56 см Светло-желтая (18007001130.B0F)</name>
@@ -107063,7 +107211,7 @@
 			</offer>
 			<offer available="true" id="440609387">
 				<price>980</price>
-				<stock_quantity>10</stock_quantity>
+				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые леггинсы для девочки Бемби SHR845-Y00 158 см Черные (26845722271.Y00)</name>
@@ -109763,7 +109911,7 @@
 			</offer>
 			<offer available="true" id="444670553">
 				<price>799</price>
-				<stock_quantity>7</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636879</categoryId>
 				<name>Подростковое школьное платье для девочки Бемби City collection PL413-800 146 см Синее (14413726668.800)</name>
@@ -114200,6 +114348,53 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
 					<![CDATA[октябрь 2024]]></param>
 			</offer>
+			<offer available="true" id="453568997">
+				<price>1489</price>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636767</categoryId>
+				<name>Подростковое платье-вышиванка для девочки Бемби Этно PL379-2L6 140 см Молочное/Красное (14379723845.2L6)</name>
+				<name_ua>Підліткова сукня-вишиванка для дівчинки Бембі Етно PL379-2L6 140 см Молочна/Червона (14379723845.2L6)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)d.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[Платье прямого силуэта, отрезное по талии, расширенное к низу. Цвет молочный. Перед и рукава украшены машинной вышивкой. По переду центральная застежка - разрез, который фиксируется шнуром с кисточками. Рукав вшивной, длинный, из двух частей. Нижняя часть рукава по низу собрана на резинку. Горловина обработана обшивкой. Состав ткани: текстильное полотно 70% - лен; 30% - вискоза. Коллекция Этно - это интерпретация классических мотивов украинской традиционной одежды в современном видении дизайнеров Bembi. Вышиванка стала органическим центром современного модного образа. В детском гардеробе это незаменимая вещь, которая актуальна как на каждый день, так и на особые события. Вышитые изделия одинаково хорошо сочетаются как с джинсами и кроссовками, так и с классическими моделями из детского гардероба.]]></description>
+				<description_ua>
+					<![CDATA[Сукня прямого силуету, відрізна по талії, розширена донизу. Колір - молочний. Перед та рукави прикрашені машинною вишивкою. По переду центральна застібка – розріз, який фіксується шнуром із китицями. Рукав вшивний, довгий, із двох частин. Нижня частина рукава внизу зібрана на гумку. Горловина оброблена обшивкою. склад тканини: текстильне полотно 70% - льон; 30% – віскоза. Колекція Етно – це інтерпретація класичних мотивів українського традиційного одягу у сучасному баченні дизайнерів Bembi. Вишиванка стала органічним центром модного сучасного образу. У дитячому гардеробі це незамінна річ, яка є актуальною як на кожен день, так і на особливі події. Вишиті вироби однаково добре поєднуються як із джинсами та кросівками, так і з класичними моделями з дитячого гардеробу.]]></description_ua>
+				<article>14379723845.2L6</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008302;1010395">
+					<![CDATA[Красный, Молочный]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013286">
+					<![CDATA[140]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416624">
+					<![CDATA[10 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209909000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[70% лен, 30% вискоза]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[PL379-2L6]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011354">
+					<![CDATA[Лен]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045042483]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[Етно PL379-2L6]]></param>
+				<param name="Довжина рукава" paramid="105869" valueid="638464">
+					<![CDATA[С длинными рукавами]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
+					<![CDATA[октябрь 2024]]></param>
+			</offer>
 			<offer available="true" id="453569006">
 				<price>1489</price>
 				<stock_quantity>2</stock_quantity>
@@ -115284,7 +115479,7 @@
 			</offer>
 			<offer available="true" id="455477444">
 				<price>420</price>
-				<stock_quantity>8</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф Бемби GF94-100 92 см Белая (02094001137.100)</name>
@@ -115321,6 +115516,54 @@
 					<![CDATA[Интерлок]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4823116478220]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[GF94-100]]></param>
+				<param name="Кількість предметів" paramid="92802" valueid="475520">
+					<![CDATA[1]]></param>
+				<param name="Довжина рукава" paramid="105869" valueid="638464">
+					<![CDATA[С длинными рукавами]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
+					<![CDATA[октябрь 2024]]></param>
+			</offer>
+			<offer available="true" id="455477499">
+				<price>420</price>
+				<stock_quantity>2</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636535</categoryId>
+				<name>Детская водолазка-гольф Бемби GF94-100 98 см Белая (02094001138.100)</name>
+				<name_ua>Дитяча водолазка-гольф Бембі GF94-100 98 см Біла (02094001138.100)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/gf94(11)_01(100)c.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детская водолазка-гольф из коллекции <strong>Бемби</strong>. Модель отшита из ткани интерлок, в составе которой натуральный хлопок. Базовые оттенки дополнят любой стиль и будут сочетаться с другими вещами в гардеробе.</p><p><strong>Особенности</strong>:</p><ul><li>Модель средней длины.</li><li>Гольф прямого силуэта.</li><li>Высокий воротник-стойка защитит горло от холода и ветра.</li><li>Длинный рукав на манжете для дополнительного комфорта.</li><li>Манжеты и воротник с трикотажной резинкой.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Стирать в прохладной воде, не горячее 30-40℃.</li><li>Можно использовать как обычный стиральный порошок, так и жидкие моющие средства.</li><li>При стирке вручную нельзя сильно тереть, иначе можно испортить трикотажное полотно.</li><li>Выжимать изделие нужно очень бережно, не перекручивая его.</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитяча водолазка-гольф із колекції <strong>Бембі</strong>. Модель відшита з тканини інтерлок, у складі якої натуральна бавовна. Базові відтінки доповнять будь-який стиль і поєднуватимуться з іншими речами в гардеробі.</p><p><strong>Особливості:</strong></p><ul><li>Модель середньої довжини.</li><li>Гольф прямого силуету.</li><li>Високий комір-стійка захистить горло від холоду та вітру.</li><li>Довгий рукав на манжеті для додаткового комфорту.</li><li>Манжети і комір з трикотажною гумкою.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Прати в холодній воді, не гарячіше 30-40℃.</li><li>Можна використовувати як звичайний пральний порошок, так і рідкі миючі засоби.</li><li>Під час прання вручну не можна сильно терти, інакше можна зіпсувати трикотажне полотно.</li><li>Вижимати виріб потрібно дуже дбайливо, не перекручуючи його.</li></ul>]]></description_ua>
+				<article>02094001138.100</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008176">
+					<![CDATA[Белый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013216">
+					<![CDATA[98]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416568">
+					<![CDATA[3 года]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% хлопок]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[GF94-100]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1236383">
+					<![CDATA[Интерлок]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4823116478237]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[GF94-100]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
@@ -116090,7 +116333,7 @@
 			</offer>
 			<offer available="true" id="455479234">
 				<price>150</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668223</categoryId>
 				<name>Подростковый топ для девочки Бемби MK21-Y00 146 см Черный (10021021068.Y00)</name>
@@ -116613,7 +116856,7 @@
 			</offer>
 			<offer available="true" id="455479349">
 				<price>409</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668211</categoryId>
 				<name>Набор подростковых трусов-слипов 3 шт для девочки Бемби NB16-1L1 152 см Белый/Красный (110160210701L1)</name>
@@ -119737,7 +119980,7 @@
 			</offer>
 			<offer available="true" id="455480764">
 				<price>570</price>
-				<stock_quantity>12</stock_quantity>
+				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637015</categoryId>
 				<name>Подростковые лосины для девочки Бемби SHR822-Y00 146 см Черные (26822727468.Y00)</name>
@@ -119951,7 +120194,7 @@
 			</offer>
 			<offer available="true" id="455482674">
 				<price>260</price>
-				<stock_quantity>47</stock_quantity>
+				<stock_quantity>48</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635895</categoryId>
 				<name>Детские ползунки для новорожденных мальчиков Бемби PZ13-A00 56 см Светло-голубые (16013001130.A00)</name>
@@ -121263,7 +121506,7 @@
 			</offer>
 			<offer available="true" id="45637360">
 				<price>190</price>
-				<stock_quantity>14</stock_quantity>
+				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК4 92 см Белая (10004021237.100)</name>
@@ -121891,78 +122134,6 @@
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 			</offer>
-			<offer available="true" id="45637544">
-				<price>200</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4668217</categoryId>
-				<name>Детская майка для девочки Бемби МК6 104 см Белая (10006021239.100)</name>
-				<name_ua>Дитяча майка для дівчинки Бембі МК6 104 см Біла (10006021239.100)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/mk6(12)_01(100)a.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/mk6(12)_01(100)b.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/mk6(12)_01(100)c.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Детская майка из коллекции <strong>Бемби</strong>. Модель отшита из материала рибана, в составе натуральный хлопок. Майка довольно универсальная, её можно носить дома, под одеждой, чтобы согреться в холодную пору или во время ночного отдыха.</p>
-<p><strong>Особенности</strong>:</p>
-<ul>
-<li>Модель на широких бретелях.</li>
-<li>Однотонная модель без боковых швов.</li>
-<li>Майка декорирована кружевом.</li>
-<li>Модель прямого кроя.</li>
-<li>Майка создана из хлопкового материала, который идеально подходит для детей.</li>
-<li>Хлопок не вызывает аллергических реакций и очень приятен к телу.</li>
-<li>Ткань не натирает, прекрасно впитывает влагу, проводит тепло и легко стирается.</li>
-</ul>
-<p><strong>Рекомендации по уходу:</strong></p>
-<ul>
-<li>Стирка в стиральной машине 40℃.</li>
-<li>Не гладьте графические элементы.</li>
-<li>Не подвергать химической чистке.</li>
-<li>Стирать, вывернув наизнанку.</li>
-</ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Дитяча майка з колекції <strong>Бембі</strong>. Модель зшита з матеріалу рібана, у складі натуральна бавовна. Майка досить універсальна, її можна носити вдома, під одягом, щоб зігрітися в холодну пору або під час нічного відпочинку.</p>
-<p><strong>Особливості</strong>:</p>
-<ul>
-<li>Модель на широких бретелях.</li>
-<li>Однотонна модель без бічних швів.</li>
-<li>Майка декорована мереживом.</li>
-<li>Модель прямого крою.</li>
-<li>Майка створена з бавовняного матеріалу, який ідеально підходить для дітей.</li>
-<li>Бавовна не викликає алергічних реакцій і дуже приємна до тіла.</li>
-<li>Тканина не натирає, прекрасно вбирає вологу, проводить тепло і легко переться.</li>
-</ul>
-<p><strong>Рекомендації щодо догляду:</strong></p>
-<ul>
-<li>Прання у пральній машині 40℃.</li>
-<li>Не прасуйте графічні елементи.</li>
-<li>Не піддавати хімічному чищенню.</li>
-<li>Прати, вивернувши навиворіт.</li>
-</ul>]]></description_ua>
-				<article>10006021239.100</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008176">
-					<![CDATA[Белый]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013685">
-					<![CDATA[104]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6103320000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% хлопок]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[МК6-100]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[МК6]]></param>
-				<param name="Кількість предметів" paramid="92802" valueid="475520">
-					<![CDATA[1]]></param>
-			</offer>
 			<offer available="true" id="45637568">
 				<price>200</price>
 				<stock_quantity>1</stock_quantity>
@@ -122574,7 +122745,7 @@
 			</offer>
 			<offer available="true" id="45637704">
 				<price>219</price>
-				<stock_quantity>13</stock_quantity>
+				<stock_quantity>14</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668271</categoryId>
 				<name>Детская майка для мальчика Бемби МК12 128 см Серый меланж (10012011243.MX0)</name>
@@ -123981,7 +124152,7 @@
 			</offer>
 			<offer available="true" id="459708959">
 				<price>570</price>
-				<stock_quantity>17</stock_quantity>
+				<stock_quantity>18</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби GF2-G02 116 см Бежевая (02002001741.G02)</name>
@@ -124610,7 +124781,7 @@
 			</offer>
 			<offer available="true" id="461141189">
 				<price>495</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>1658277</categoryId>
 				<name>Детские термокальсоны для мальчика Бемби SHR289-HM0 116 см Коричневый меланж (26289001241.HM0)</name>
@@ -125722,53 +125893,6 @@
 					<![CDATA[ноябрь 2024]]></param>
 				<param name="Вид" paramid="223602" valueid="3159465">
 					<![CDATA[Куртки]]></param>
-			</offer>
-			<offer available="true" id="464323069">
-				<price>1650</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4648680</categoryId>
-				<name>Детские зимние штаны Бемби SHR778-Y00 158 см Черные (26778703371. Y00)</name>
-				<name_ua>Дитячі зимові штани Бембі SHR778-Y00 158 см Чорні (26778703371. Y00)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/shr778(33)_01(y00)2a.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/shr778(33)_01(y00)2b.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/shr778(33)_01(y00)2c.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/shr778(33)_01(y00)2d.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Подростковые зимние штаны из коллекции <strong>Бемби</strong>. Модель пошита из водоотталкивающей плащевки. Отличный вариант для носки в зимнее время. Сочетается с любым верхом и обувью.</p><p><strong>Особенности</strong>:</p><ul><li>Однотонная стеганая модель.</li><li>Универсальные зимние штаны.</li><li>Подкладка выполнена из материала супрем.</li><li>Все изделие отшито на утеплителе Hollowsoft 100.</li><li>Модель с вшивными карманами и светоотражающими элементами.</li><li>Пояс и низ брюк на резинке.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Одежду следует постирать и высушить, полностью застегнув молнию и вывернув наизнанку.</li><li>Машинная стирка в холодной воде с одинаковыми цветами.</li><li>Не используйте смягчители.</li><li>При необходимости используйте отбеливатель без хлора.</li><li>Сушка при низкой температуре.</li><li>Не гладить.</li><li>Не подвергать химической чистке.</li></ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Підліткові зимові штани з колекції <strong>Бембі</strong>. Модель пошита з водовідштовхувальної плащової тканини. Відмінний варіант для носіння в зимовий час. Поєднується з будь-яким верхом і взуттям.</p><p><strong>Особливості</strong>:</p><ul><li>Однотонна стьобана модель.</li><li>Універсальні зимові штани.</li><li>Підкладка виконана з матеріалу супрем.</li><li>Весь виріб відшито на утеплювачі Hollowsoft 100.</li><li>Модель із вшивними кишенями та світловідбивними елементами.</li><li>Пояс і низ штанів на гумці.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Одяг слід випрати і висушити, повністю застебнувши блискавку і вивернувши навиворіт.</li><li>Машинне прання у холодній воді з однаковими кольорами.</li><li>Не використовуйте пом&#039;якшувачі.</li><li>За потреби використовуйте відбілювач без хлору.</li><li>Сушіння при низькій температурі.</li><li>Не прасувати.</li><li>Не піддавати хімічному чищенню.</li></ul>]]></description_ua>
-				<article>26778703371.Y00</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008470">
-					<![CDATA[Черный]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013475">
-					<![CDATA[158]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416648">
-					<![CDATA[13 лет]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209300000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% полиэстер]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[SHR778-Y00]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Матеріал" paramid="131573" valueid="1247085">
-					<![CDATA[Плащевка]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4823116467415]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[SHR778-Y00]]></param>
-				<param name="Керування новою колекцією" paramid="248698" valueid="4760819">
-					<![CDATA[ноябрь 2024]]></param>
-				<param name="Вид" paramid="223602" valueid="4616955">
-					<![CDATA[Штаны]]></param>
 			</offer>
 			<offer available="true" id="464323169">
 				<price>2850</price>
@@ -126933,7 +127057,7 @@
 			</offer>
 			<offer available="true" id="467791304">
 				<price>735</price>
-				<stock_quantity>14</stock_quantity>
+				<stock_quantity>15</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Детское боди-платье для новорожденных девочек Бемби BD222-200 74 см Молочное (01222727434.200)</name>
@@ -127362,7 +127486,7 @@
 			</offer>
 			<offer available="true" id="467791494">
 				<price>940</price>
-				<stock_quantity>3</stock_quantity>
+				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636279</categoryId>
 				<name>Детский утепленный флисовый комбинезон для мальчика Бемби KB226-YX0 86 см Черный/Серый (03226702136.YX0)</name>
@@ -127413,7 +127537,7 @@
 			</offer>
 			<offer available="true" id="467791509">
 				<price>940</price>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636279</categoryId>
 				<name>Детский утепленный флисовый комбинезон для мальчика Бемби KB226-YX0 92 см Черный/Серый (03226702137.YX0)</name>
@@ -127464,7 +127588,7 @@
 			</offer>
 			<offer available="true" id="467791524">
 				<price>940</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636279</categoryId>
 				<name>Детский утепленный флисовый комбинезон для мальчика Бемби KB226-YX0 98 см Черный/Серый (03226702138.YX0)</name>
@@ -127566,7 +127690,7 @@
 			</offer>
 			<offer available="true" id="467791539">
 				<price>990</price>
-				<stock_quantity>13</stock_quantity>
+				<stock_quantity>14</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636279</categoryId>
 				<name>Детский утепленный флисовый комбинезон для мальчика Бемби KB226-YX0 104 см Черный/Серый (03226702139.YX0)</name>
@@ -132528,7 +132652,7 @@
 			<offer available="true" id="502460819">
 				<price>389</price>
 				<price_old>699</price_old>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636879</categoryId>
 				<name>Детское летнее платье для девочки Бемби PL418-200 116 см Молочное (14418321041.200)</name>
@@ -132574,7 +132698,7 @@
 			<offer available="true" id="502460829">
 				<price>389</price>
 				<price_old>699</price_old>
-				<stock_quantity>1</stock_quantity>
+				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636879</categoryId>
 				<name>Детское летнее платье для девочки Бемби PL418-U00 116 см Мятное (14418321041.U00)</name>
@@ -134325,7 +134449,7 @@
 			</offer>
 			<offer available="true" id="507927994">
 				<price>170</price>
-				<stock_quantity>27</stock_quantity>
+				<stock_quantity>28</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669777</categoryId>
 				<name>Детская повязка на голову для девочки Бемби GU114-200 46-47 Молочная (30114027419.200)</name>
@@ -135018,7 +135142,7 @@
 			</offer>
 			<offer available="true" id="521377654">
 				<price>840</price>
-				<stock_quantity>34</stock_quantity>
+				<stock_quantity>35</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636735</categoryId>
 				<name>Подростковая летняя пижама для девочки Бемби KP294-120 140 см Белый/Молочный (05294521045.120)</name>
@@ -135312,7 +135436,7 @@
 			</offer>
 			<offer available="true" id="521378144">
 				<price>685</price>
-				<stock_quantity>50</stock_quantity>
+				<stock_quantity>49</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636255</categoryId>
 				<name>Детская летняя пижама для мальчика Бемби PG58-X40 116 см Серый/Голубой (13058511041.X40)</name>
@@ -136678,7 +136802,7 @@
 			</offer>
 			<offer available="true" id="93780848">
 				<price>470</price>
-				<stock_quantity>27</stock_quantity>
+				<stock_quantity>20</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Гольф школьный детский Бемби ГФ94-100 110 см Белый</name>
@@ -136722,7 +136846,7 @@
 			</offer>
 			<offer available="true" id="93780854">
 				<price>470</price>
-				<stock_quantity>38</stock_quantity>
+				<stock_quantity>31</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 116 см Белая (02094001141.100)</name>
@@ -136764,7 +136888,7 @@
 			</offer>
 			<offer available="true" id="93780860">
 				<price>470</price>
-				<stock_quantity>38</stock_quantity>
+				<stock_quantity>36</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 122 см Белая (02094001142.100)</name>
@@ -136850,7 +136974,7 @@
 			</offer>
 			<offer available="true" id="93780872">
 				<price>560</price>
-				<stock_quantity>36</stock_quantity>
+				<stock_quantity>38</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Детская водолазка-гольф для мальчика Бемби ГФ94-100 134 см Белая (02094001144.100)</name>
@@ -137068,7 +137192,7 @@
 			</offer>
 			<offer available="true" id="93781286">
 				<price>265</price>
-				<stock_quantity>23</stock_quantity>
+				<stock_quantity>22</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
 				<name>Детские шорты на резинке Бемби ШР582-Y00 116 см Черные (26582011041.Y00)</name>
