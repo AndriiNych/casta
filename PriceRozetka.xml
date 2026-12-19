@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 20:09">
+<yml_catalog date="2026-12-19 12:09">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -14090,7 +14090,7 @@
 			</offer>
 			<offer available="true" id="323201590">
 				<price>199</price>
-				<stock_quantity>18</stock_quantity>
+				<stock_quantity>17</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Боди Бемби BD196-00C 68 см Разноцветное (01196701233.00C)</name>
@@ -14135,7 +14135,7 @@
 			</offer>
 			<offer available="true" id="323201602">
 				<price>219</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Детское боди Бемби BD196-00C 80 см Разноцветное (01196701235.00C)</name>
@@ -15582,7 +15582,7 @@
 			</offer>
 			<offer available="true" id="330228247">
 				<price>290</price>
-				<stock_quantity>97</stock_quantity>
+				<stock_quantity>96</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668283</categoryId>
 				<name>Детский комплект белья (топ + трусы) для девочки Бемби KP266 (100) 122 см Белый (05266021042.100)</name>
@@ -38626,7 +38626,7 @@
 			</offer>
 			<offer available="true" id="350595327">
 				<price>205</price>
-				<stock_quantity>21</stock_quantity>
+				<stock_quantity>20</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-400 116 см Голубые (4823109694781)</name>
@@ -38939,7 +38939,7 @@
 			</offer>
 			<offer available="true" id="350595351">
 				<price>205</price>
-				<stock_quantity>31</stock_quantity>
+				<stock_quantity>30</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-R00 122 см Бирюзовые (4823109695276)</name>
@@ -50241,7 +50241,7 @@
 			<offer available="true" id="365412819">
 				<price>319</price>
 				<price_old>479</price_old>
-				<stock_quantity>11</stock_quantity>
+				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
 				<name>Детский теплый свитшот для мальчика Бемби ДЖ341-Y00 122 см Черный (35341702142.Y00)</name>
@@ -70147,6 +70147,89 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
 					<![CDATA[ноябрь 2023]]></param>
 			</offer>
+			<offer available="true" id="404750589">
+				<price>1400</price>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4648680</categoryId>
+				<name>Детский зимний полукомбинезон Бемби ПК206 98 см Серый (17206703338.X00)</name>
+				<name_ua>Дитячий зимовий напівкомбінезон Бембі ПК206 98 см Сірий (17206703338.X00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/pk206(33)_01(x00)2a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/pk206(33)_01(x00)2b.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский полукомбинезон для мальчиков от <strong>Бемби</strong> на зиму. Представляет собой теплые дутые детские штаны с высокой спинкой и передом. Это именно то, что нужно для катания на санках и игры в снежки!</p>
+<p><strong>Особенности</strong>:</p>
+<ul>
+<li>Застегиваются на замочек по центру.</li>
+<li>Надежно удерживаются эластичными шлейками.</li>
+<li>Шлейки застегиваются на крепеж и регулируются по длине.</li>
+<li>По бокам и спинке полукомбинезон собран резинкой.</li>
+<li>Спереди над коленом и под коленом прострочено, чтобы не сбивался утеплитель.</li>
+<li>Внизу в штанах есть внутренние вшитые манжеты, которые не дают попадать снегу в обувь и берегут тепло.</li>
+</ul>
+<p><strong>Рекомендации по уходу: </strong></p>
+<ul>
+<li>Не предназначен для частых стирок.</li>
+<li>Загрязнения легко убираются при помощи влажной губки или полоскания под водой.</li>
+<li>Можно стирать в стиральной машинке, предварительно вывернув изделие наизнанку, застегнув все молнии.</li>
+<li>Не использовать отбеливающие средства и кондиционер-ополаскиватель.</li>
+<li>Не замачивать в воде.</li>
+<li>Сохнет при комнатной температуре.</li>
+<li>Придерживаться указаний на ярлыке изделия.</li>
+</ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий напівкомбінезон для хлопчиків від <strong>Бембі</strong> на зиму. Представляє собою теплі дуті дитячі штани з високою спинкою і передом. Це саме те, що потрібно для катання на санчатах і гри в сніжки!</p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li>Застібаються на замочок по центру.</li>
+<li>Надійно утримуються еластичними шлейками.</li>
+<li>Шлейки застібаються на кріплення і регулюються за довжиною.</li>
+<li>З боків і спинки напівкомбінезон зібраний гумкою.</li>
+<li>Спереду над коліном і під коліном прострочено, щоб не збивався утеплювач.</li>
+<li>Внизу в штанях є внутрішні вшиті манжети, які не дають потрапляти снігу у взуття і бережуть тепло.</li>
+</ul>
+<p><strong>Рекомендації щодо догляду:</strong></p>
+<ul>
+<li>Не призначений для частих прань.</li>
+<li>Забруднення легко забираються за допомогою вологої губки або полоскання під водою.</li>
+<li>Можна прати в пральній машинці, попередньо вивернувши виріб навиворіт, застебнувши всі блискавки.</li>
+<li>Не використовувати відбілюючі засоби та кондиціонер-ополіскувач.</li>
+<li>Не замочувати у питній воді.</li>
+<li>Сохне за кімнатної температури.</li>
+<li>Дотримуватись вказівок на ярлику виробу.</li>
+</ul>]]></description_ua>
+				<article>17206703338.X00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008407">
+					<![CDATA[Серый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013216">
+					<![CDATA[98]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416568">
+					<![CDATA[3 года]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[ПК206-X00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045010291]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[ПК206]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+				<param name="Вид" paramid="223602" valueid="4616952">
+					<![CDATA[Полукомбинезоны]]></param>
+			</offer>
 			<offer available="true" id="404750592">
 				<price>1400</price>
 				<stock_quantity>1</stock_quantity>
@@ -70871,6 +70954,85 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
 					<![CDATA[ноябрь 2023]]></param>
 			</offer>
+			<offer available="true" id="404750691">
+				<price>2150</price>
+				<price_old>2800</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4635463</categoryId>
+				<name>Подростковое зимнее пальто для девочки Бемби КТ305 158 см Ягодное (33305423371.J00)</name>
+				<name_ua>Куртка зимова дитяча Бембі КТ305 158 см Ягідна (33305423371.J00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt305(33)_01(j00)g.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детская зимняя детская куртка от <strong>Бемби</strong> отшита из плащевки. Модель с вшивными рукавами и с капюшоном. Рукава с внутренними манжетами.</p>
+<p><strong>Особенности</strong>:</p>
+<ul>
+<li>Удлиненный крой.</li>
+<li>Большие накладные карманы по бокам.</li>
+<li>На рукаве и спинке расположены светоотражающие элементы.</li>
+<li>Куртка застегивается на замочек.</li>
+<li>Удобный капюшон дополняет теплую зимнюю куртку.</li>
+</ul>
+<p><strong>Рекомендации по уходу:</strong></p>
+<ul>
+<li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li>
+<li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li>
+<li>Отжим на низких оборотах.</li>
+<li>Не сушить в сушильной машине.</li>
+</ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитяча зимова дитяча куртка від <strong>Бембі</strong> відшита з плащової тканини. Модель з вшивними рукавами та з капюшоном. Рукава з внутрішніми манжетами.</p>
+<p><strong>Особливості</strong>:</p>
+<ul>
+<li>Подовжений крій.</li>
+<li>Великі накладні кишені з боків.</li>
+<li>На рукаві та спинці розташовані світловідбиваючі елементи.</li>
+<li>Куртка застібається на замочок.</li>
+<li>Зручний капюшон доповнює теплу зимову куртку.</li>
+</ul>
+<p><strong>Рекомендації щодо догляду:</strong></p>
+<ul>
+<li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li>
+<li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li>
+<li>Віджимання на низьких оборотах.</li>
+<li>Не сушити у сушильній машині.</li>
+</ul>]]></description_ua>
+				<article>33305423371.J00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1009793">
+					<![CDATA[Приглушенный малиновый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013475">
+					<![CDATA[158]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416648">
+					<![CDATA[13 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ305-J00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045009813]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[КТ305]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+			</offer>
 			<offer available="true" id="404750697">
 				<price>2600</price>
 				<stock_quantity>1</stock_quantity>
@@ -70944,6 +71106,162 @@
 					<![CDATA[Хлопок, Плащевка]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4824045011236]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[КТ306]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+			</offer>
+			<offer available="true" id="404750700">
+				<price>2600</price>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4635463</categoryId>
+				<name>Детское зимнее пальто для девочки Бемби КТ306 116 см Розовое (33306423341.300)</name>
+				<name_ua>Куртка зимова дитяча Бембі КТ306 116 см Рожева (33306423341.300)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)g.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Зимняя куртка для девочки <strong>Бемби</strong> выполнена из водоотталкивающей плащевки. Модель с вшивным капюшоном и рукавами с манжетами из качкорсе. В качестве утеплителя используется Comforcold и флисовая подкладка внутри — Comforlight.</p>
+<p><strong>Особенности</strong>:</p>
+<ul>
+<li>Модель прямого удлиненного кроя.</li>
+<li>Куртка с вшивным капюшоном.</li>
+<li>Застегивается молнией с наружной ветрозащитной планкой на кнопках.</li>
+<li>Рукава с внутренними манжетами.</li>
+<li>Вшивные карманы.</li>
+</ul>
+<p><strong>Рекомендации по уходу:</strong></p>
+<ul>
+<li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li>
+<li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li>
+<li>Отжим на низких оборотах.</li>
+<li>Не сушить в сушильной машине.</li>
+</ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Зимова куртка для дівчинки <strong>Бембі</strong> виконана з водовідштовхувальної плащової тканини. Модель з вшивним капюшоном та рукавами з манжетами з качкорсу. У якості утеплювача використовується Comforcold і флісова підкладка всередині — Comforlight.</p>
+<p><strong>Особливості</strong>:</p>
+<ul>
+<li>Модель прямого подовженого крою.</li>
+<li>Куртка із вшивним капюшоном.</li>
+<li>Застібається блискавкою із зовнішньою вітрозахисною планкою на кнопках.</li>
+<li>Рукава з внутрішніми манжетами.</li>
+<li>Вшивні кишені.</li>
+</ul>
+<p><strong>Рекомендації щодо догляду:</strong></p>
+<ul>
+<li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li>
+<li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li>
+<li>Віджимання на низьких оборотах.</li>
+<li>Не сушити у сушильній машині.</li>
+</ul>]]></description_ua>
+				<article>33306423341.300</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008484">
+					<![CDATA[Насыщенный сиреневый розовый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013636">
+					<![CDATA[116]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416592">
+					<![CDATA[6 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ306-300]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045011243]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[КТ306]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+			</offer>
+			<offer available="true" id="404750706">
+				<price>2750</price>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4635463</categoryId>
+				<name>Детское зимнее пальто для девочки Бемби КТ306 128 см Розовое (33306423343.300)</name>
+				<name_ua>Куртка зимова дитяча Бембі КТ306 128 см Рожева (33306423343.300)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt306(33)_01(300)g.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Зимняя куртка для девочки <strong>Бемби</strong> выполнена из водоотталкивающей плащевки. Модель с вшивным капюшоном и рукавами с манжетами из качкорсе. В качестве утеплителя используется Comforcold и флисовая подкладка внутри — Comforlight.</p>
+<p><strong>Особенности</strong>:</p>
+<ul>
+<li>Модель прямого удлиненного кроя.</li>
+<li>Куртка с вшивным капюшоном.</li>
+<li>Застегивается молнией с наружной ветрозащитной планкой на кнопках.</li>
+<li>Рукава с внутренними манжетами.</li>
+<li>Вшивные карманы.</li>
+</ul>
+<p><strong>Рекомендации по уходу:</strong></p>
+<ul>
+<li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li>
+<li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li>
+<li>Отжим на низких оборотах.</li>
+<li>Не сушить в сушильной машине.</li>
+</ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Зимова куртка для дівчинки <strong>Бембі</strong> виконана з водовідштовхувальної плащової тканини. Модель з вшивним капюшоном та рукавами з манжетами з качкорсу. У якості утеплювача використовується Comforcold і флісова підкладка всередині — Comforlight.</p>
+<p><strong>Особливості</strong>:</p>
+<ul>
+<li>Модель прямого подовженого крою.</li>
+<li>Куртка із вшивним капюшоном.</li>
+<li>Застібається блискавкою із зовнішньою вітрозахисною планкою на кнопках.</li>
+<li>Рукава з внутрішніми манжетами.</li>
+<li>Вшивні кишені.</li>
+</ul>
+<p><strong>Рекомендації щодо догляду:</strong></p>
+<ul>
+<li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li>
+<li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li>
+<li>Віджимання на низьких оборотах.</li>
+<li>Не сушити у сушильній машині.</li>
+</ul>]]></description_ua>
+				<article>33306423343.300</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1490904">
+					<![CDATA[Очень светлый коралловый розовый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013608">
+					<![CDATA[128]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416608">
+					<![CDATA[8 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ306-300]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045011267]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[КТ306]]></param>
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
@@ -71363,6 +71681,57 @@
 				<param name="Вид" paramid="223602" valueid="3159465">
 					<![CDATA[Куртки]]></param>
 			</offer>
+			<offer available="true" id="404750751">
+				<price>1499</price>
+				<price_old>2250</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4635447</categoryId>
+				<name>Детская зимняя куртка для девочки Бемби КТ308 104 см Коричневая (33308413339.H00)</name>
+				<name_ua>Дитяча зимова куртка для дівчинки Бембі КТ308 104 см Коричнева (33308413339.H00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt308(33)_01(h00)g.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Зимняя детская куртка от <strong>Бемби</strong> из практичного водоотталкивающего материала. Модель с универсальным дизайном, который понравится любому ребенку. Отлично защищает от ветра, осадков и холода.</p> <p><strong>Особенности</strong>:</p> <ul> <li>Застёгивается на замочек с ветрозащитной планкой.</li> <li>Спереди есть прорезные карманы с клапанами.</li> <li>Рукав типа реглан имеет внутреннюю манжету, благодаря которой можно носить край рукава раскатанным или подкачаным.</li> <li>Спинка удлиненная и скругленная.</li> <li>На спинке и рукаве есть светоотражатели.</li> <li>Уютная флисовая подкладка.</li> <li>Глубокий регулируемый капюшон.</li> <li>Петелька для удобного хранения.</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li> <li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li> <li>Отжим на низких оборотах.</li> <li>Не сушить в сушильной машине.</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Зимова дитяча куртка від <strong>Бембі</strong> з практичного водовідштовхувального матеріалу. Модель з універсальним дизайном, який сподобається будь-якій дитині. Відмінно захищає від вітру, опадів і холоду.</p> <p><strong>Особливості:</strong></p> <ul> <li>Застібається на замочок із вітрозахисною планкою.</li> <li>Спереду є прорізні кишені з клапанами.</li> <li>Рукав типу реглан має внутрішню манжету, завдяки якій можна носити край рукава розкатаним або підкачаним.</li> <li>Спинка подовжена та заокруглена.</li> <li>На спинці та рукаві є світловідбивачі.</li> <li>Затишна флісова підкладка.</li> <li>Глибокий регульований капюшон.</li> <li>Петелька для зручного зберігання.</li> </ul> <p><strong>Рекомендації щодо догляду:</strong></p> <ul> <li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li> <li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li> <li>Віджимання на низьких оборотах.</li> <li>Не сушити у сушильній машині.</li> </ul>]]></description_ua>
+				<article>33308413339.H00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008435">
+					<![CDATA[Коричневый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013685">
+					<![CDATA[104]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416576">
+					<![CDATA[4 года]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ308-H00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045010093]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[КТ308]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+				<param name="Вид" paramid="223602" valueid="3159465">
+					<![CDATA[Куртки]]></param>
+			</offer>
 			<offer available="true" id="404750754">
 				<price>1499</price>
 				<price_old>2250</price_old>
@@ -71517,6 +71886,56 @@
 				<param name="Вид" paramid="223602" valueid="3159465">
 					<![CDATA[Куртки]]></param>
 			</offer>
+			<offer available="true" id="404750787">
+				<price>1549</price>
+				<price_old>3200</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636303</categoryId>
+				<name>Детская зимняя термо куртка для мальчика Бемби КТ309 128 см Синяя (33309413343.800)</name>
+				<name_ua>Дитяча зимова термо куртка для хлопчика Бембі КТ309 128 см Синя (33309413343.800)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)g.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt309(33)_01(800)h.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Зимняя детская куртка для мальчика от <strong>Бемби</strong>. Теплая модель из высококачественных материалов, хорошо переносящих стирку &mdash; это просто находка! Обеспечивает максимальный комфорт и защиту от холода.</p> <p><strong>Особенности:</strong></p> <ul> <li>Куртка изготовлена из водоотталкивающей плащевки с термоутеплителем.</li> <li>Спереди накладные карманы с клапанами на кнопочках и прорезные карманы на замочках.</li> <li>Застёгивается на замок с ветрозащитной планкой на кнопочках.</li> <li>На спине и на рукаве расположены светоотражающие элементы, поэтому ребенка хорошо видно в темное время суток.</li> <li>Глубокий вшивной капюшон со стяжкой для защиты от ветра и осадков.</li> <li>Рукава с внутренними манжетами для дополнительного комфорта.</li> <li>Предусмотрена защита для подбородка.</li> </ul> <p><strong>Рекомендации по уходу:</strong></p> <ul> <li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li> <li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li> <li>Отжим на низких оборотах.</li> <li>Не сушить в сушильной машине.</li> </ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Зимова дитяча куртка для хлопчика від <strong>Бембі</strong>. Тепла модель із високоякісних матеріалів, які добре переносять прання ─ це просто знахідка! Забезпечує максимальний комфорт і захист від холоду.</p> <p><strong>Особливості:</strong></p> <ul> <li>Куртка виготовлена з водовідштовхувальної плащової тканини з термоутеплювачем.</li> <li>Спереду накладні кишені з клапанами на кнопочках і прорізні кишені на замочках.</li> <li>Застібається на замок із вітрозахисною планкою на кнопочках.</li> <li>На спині та на рукаві розташовані світловідбивні елементи, тому дитину добре видно в темний час доби.</li> <li>Глибокий вшивний капюшон зі стяжкою для захисту від вітру та опадів.</li> <li>Рукава з внутрішніми манжетами для додаткового комфорту.</li> <li>Передбачено захист для підборіддя.</li> </ul> <p><strong>Рекомендації щодо догляду:</strong></p> <ul> <li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li> <li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li> <li>Віджимання на низьких оборотах.</li> <li>Не сушити у сушильній машині.</li> </ul>]]></description_ua>
+				<article>33309413343.800</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008190">
+					<![CDATA[Синий]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013608">
+					<![CDATA[128]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416608">
+					<![CDATA[8 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ309-800]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045009462]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+				<param name="Вид" paramid="223602" valueid="3159465">
+					<![CDATA[Куртки]]></param>
+			</offer>
 			<offer available="true" id="404750799">
 				<price>1549</price>
 				<price_old>3200</price_old>
@@ -71664,6 +72083,84 @@
 					<![CDATA[Хлопок, Плащевка]]></param>
 				<param name="EAN" paramid="26294">
 					<![CDATA[4824045009516]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
+					<![CDATA[ноябрь 2023]]></param>
+				<param name="Вид" paramid="223602" valueid="3159465">
+					<![CDATA[Куртки]]></param>
+			</offer>
+			<offer available="true" id="404750961">
+				<price>1921</price>
+				<price_old>2989</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4636303</categoryId>
+				<name>Детская зимняя куртка длинная для мальчика Бемби КТ311 128 см Коричневая (33311513343.H00)</name>
+				<name_ua>Дитяча зимова куртка довга для хлопчика Бембі КТ311 128 см Коричнева (33311513343.H00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)11a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)11b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)g.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kt311(33)_02(h00)f.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Зимняя куртка для мальчиков <strong>Бемби</strong> выполнена из водоотталкивающей плащевки. В качестве утеплителя используется Comforcold и флисовая подкладка внутри — Comforlight. Универсальная модель подходит для любого стиля гардероба.</p>
+<p><strong>Особенности</strong>:</p>
+<ul>
+<li>Верх изготовлен из практичного полиэстера.</li>
+<li>Куртка с глубоким капюшоном, защищающим от ветра и осадков.</li>
+<li>Карманы для рук и различных мелочей.</li>
+<li>Застегивается на молнию по всей длине.</li>
+</ul>
+<p><strong>Рекомендации по уходу:</strong></p>
+<ul>
+<li>Деликатная стирка при температуре не выше 30℃ гелеобразными средствами для цветных тканей.</li>
+<li>При локальном загрязнении предварительно можно использовать жидкий пятновыводитель без содержания хлора.</li>
+<li>Отжим на низких оборотах.</li>
+<li>Не сушить в сушильной машине.</li>
+</ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Зимова куртка для хлопчиків <strong>Бембі</strong> виконана з водовідштовхувальної плащової тканини. В якості утеплювача використовується Comforcold і флісова підкладка всередині ─ Comforlight. Універсальна модель підходить для будь-якого стилю гардероба.</p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li>Верх виконаний із практичного поліестеру.</li>
+<li>Куртка з глибоким капюшоном, який захищає від вітру та опадів.</li>
+<li>Кишені для рук і різних дрібниць.</li>
+<li>Застібається на блискавку по всій довжині.</li>
+</ul>
+<p><strong>Рекомендації щодо догляду:</strong></p>
+<ul>
+<li>Делікатне прання при температурі не вище 30℃ гелеподібними засобами для кольорових тканин.</li>
+<li>При локальному забрудненні попередньо можна використовувати рідкий засіб для виведення плям без вмісту хлору.</li>
+<li>Віджимання на низьких оборотах.</li>
+<li>Не сушити у сушильній машині.</li>
+</ul>]]></description_ua>
+				<article>33311513343.H00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008148">
+					<![CDATA[Бежевый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013608">
+					<![CDATA[128]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416608">
+					<![CDATA[8 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[КТ311-H00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634;1247085">
+					<![CDATA[Хлопок, Плащевка]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045011571]]></param>
+				<param name="Артикул моделі" paramid="256977">
+					<![CDATA[КТ311]]></param>
 				<param name="Керування новою колекцією" paramid="248698" valueid="4538031">
 					<![CDATA[ноябрь 2023]]></param>
 				<param name="Вид" paramid="223602" valueid="3159465">
@@ -116771,53 +117268,6 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
 					<![CDATA[октябрь 2024]]></param>
 			</offer>
-			<offer available="true" id="453568997">
-				<price>1489</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4636767</categoryId>
-				<name>Подростковое платье-вышиванка для девочки Бемби Этно PL379-2L6 140 см Молочное/Красное (14379723845.2L6)</name>
-				<name_ua>Підліткова сукня-вишиванка для дівчинки Бембі Етно PL379-2L6 140 см Молочна/Червона (14379723845.2L6)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)a.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)b.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)c.jpg</picture>
-				<picture>https://shop.bembi.ua/uploads/products/pl379(38)_02(2l6)d.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[Платье прямого силуэта, отрезное по талии, расширенное к низу. Цвет молочный. Перед и рукава украшены машинной вышивкой. По переду центральная застежка - разрез, который фиксируется шнуром с кисточками. Рукав вшивной, длинный, из двух частей. Нижняя часть рукава по низу собрана на резинку. Горловина обработана обшивкой. Состав ткани: текстильное полотно 70% - лен; 30% - вискоза. Коллекция Этно - это интерпретация классических мотивов украинской традиционной одежды в современном видении дизайнеров Bembi. Вышиванка стала органическим центром современного модного образа. В детском гардеробе это незаменимая вещь, которая актуальна как на каждый день, так и на особые события. Вышитые изделия одинаково хорошо сочетаются как с джинсами и кроссовками, так и с классическими моделями из детского гардероба.]]></description>
-				<description_ua>
-					<![CDATA[Сукня прямого силуету, відрізна по талії, розширена донизу. Колір - молочний. Перед та рукави прикрашені машинною вишивкою. По переду центральна застібка – розріз, який фіксується шнуром із китицями. Рукав вшивний, довгий, із двох частин. Нижня частина рукава внизу зібрана на гумку. Горловина оброблена обшивкою. склад тканини: текстильне полотно 70% - льон; 30% – віскоза. Колекція Етно – це інтерпретація класичних мотивів українського традиційного одягу у сучасному баченні дизайнерів Bembi. Вишиванка стала органічним центром модного сучасного образу. У дитячому гардеробі це незамінна річ, яка є актуальною як на кожен день, так і на особливі події. Вишиті вироби однаково добре поєднуються як із джинсами та кросівками, так і з класичними моделями з дитячого гардеробу.]]></description_ua>
-				<article>14379723845.2L6</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008302;1010395">
-					<![CDATA[Красный, Молочный]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013286">
-					<![CDATA[140]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416624">
-					<![CDATA[10 лет]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209909000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[70% лен, 30% вискоза]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[PL379-2L6]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Матеріал" paramid="131573" valueid="1011354">
-					<![CDATA[Лен]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4824045042483]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[Етно PL379-2L6]]></param>
-				<param name="Довжина рукава" paramid="105869" valueid="638464">
-					<![CDATA[С длинными рукавами]]></param>
-				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
-					<![CDATA[октябрь 2024]]></param>
-			</offer>
 			<offer available="true" id="453569006">
 				<price>1489</price>
 				<stock_quantity>2</stock_quantity>
@@ -117502,7 +117952,7 @@
 			</offer>
 			<offer available="true" id="453866204">
 				<price>1440</price>
-				<stock_quantity>2</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636735</categoryId>
 				<name>Подростковая пижама для девочки Бемби KP304-331 158 см Розовая (05304721071.331)</name>
@@ -122707,6 +123157,60 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
 					<![CDATA[октябрь 2024]]></param>
 			</offer>
+			<offer available="true" id="455482744">
+				<price>2500</price>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4646088</categoryId>
+				<name>Детский зимний комбинизон-конверт для новорожденных Бембі KV42-W91 62 см Светло-серый/Светло-розовый (04042003332.W91)</name>
+				<name_ua>Дитячий зимовий комбінезон-конверт для новонароджених Бембі KV42-W91 62 см Світло-сірий/Світло-рожевий (04042003332.W91)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)a.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)b.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)c.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)d.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)e.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)f.jpg</picture>
+				<picture>https://shop.bembi.ua/uploads/products/kv42(33)_01(w91)g.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[<p>Детский зимний комбинезон-конверт для новорожденных <strong>Бемби</strong>. Модель выполнена из плащевки, полиэстера. Этот конверт выдерживает температуру до -15 градусов, обеспечивает малышу максимальный комфорт и тепло, станет незаменимым для снежных городских дней и поездок.</p><p><strong>Особенности</strong>:</p><ul><li>Теплый зимний конверт белого цвета с симпатичным детским рисунком.</li><li>Верх выполнен из водоотталкивающей плащевки, внутри флис и утеплитель.</li><li>Модель с капюшоном.</li><li>Спереди две застежки-молнии с внутренними и внешними ветрозащитными планками.</li><li>Конверт с прорезями для ремней безопасности.</li><li>Все изделие пошито на утеплителе &laquo;Comforcold&raquo;.</li></ul><p><strong>Рекомендации по уходу: </strong></p><ul><li>Не предназначен для частых стирок.</li><li>Загрязнения легко убираются при помощи влажной губки или полоскания под водой.</li><li>Можно стирать в стиральной машинке, предварительно вывернув изделие наизнанку, застегнув все молнии.</li><li>Не использовать отбеливающие средства и кондиционер-ополаскиватель.</li><li>Не замачивать в воде.</li><li>Сохнет при комнатной температуре.</li><li>Придерживаться указаний на ярлыке изделия.</li></ul>]]></description>
+				<description_ua>
+					<![CDATA[<p>Дитячий зимовий комбінезон-конверт для новонароджених <strong>Бембі</strong>. Модель виконана з плащової тканини, поліестеру. Цей конверт витримує температуру до -15 градусів, забезпечує малюкові максимальний комфорт і тепло, стане незамінним для снігових міських днів і поїздок.</p><p><strong>Особливості</strong>:</p><ul><li>Теплий зимовий конверт білого кольору із симпатичним дитячим малюнком.</li><li>Верх виконаний з водовідштовхувальної плащової тканини, всередині фліс і утеплювач.</li><li>Модель із капюшоном.</li><li>Спереду дві застібки-блискавки з внутрішніми і зовнішніми вітрозахисними планками.</li><li>Конверт із прорізами для ременів безпеки.</li><li>Весь виріб пошито на утеплювачі &laquo;Comforcold&raquo;.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Не призначений для частих прань.</li><li>Забруднення легко забираються за допомогою вологої губки або полоскання під водою.</li><li>Можна прати в пральній машинці, попередньо вивернувши виріб навиворіт, застебнувши всі блискавки.</li><li>Не використовувати відбілюючі засоби та кондиціонер-ополіскувач.</li><li>Не замочувати у питній воді.</li><li>Сохне за кімнатної температури.</li><li>Дотримуватись вказівок на ярлику виробу.</li></ul>]]></description_ua>
+				<article>04042003332.W91</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008491;1008421">
+					<![CDATA[Средний сиреневый розовый, Белый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1132087">
+					<![CDATA[62]]></param>
+				<param name="Стать" paramid="144168" valueid="1355352;1355336">
+					<![CDATA[Для мальчиков, Для девочек]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416472">
+					<![CDATA[3 месяца]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209300000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[100% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[KV42-W91]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="Матеріал" paramid="131573" valueid="1011634">
+					<![CDATA[Хлопок]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4824045010734]]></param>
+				<param name="Керування новою колекцією" paramid="248698" valueid="4741511">
+					<![CDATA[октябрь 2024]]></param>
+				<param name="Вид" paramid="192935" valueid="1964381">
+					<![CDATA[Комбинезоны-конверты]]></param>
+				<param name="Матеріал верху" paramid="252742">
+					<![CDATA[Плащевка]]></param>
+				<param name="Матеріал підкладки" paramid="252745">
+					<![CDATA[Флис]]></param>
+			</offer>
 			<offer available="true" id="455483199">
 				<price>1299</price>
 				<price_old>2537</price_old>
@@ -124376,7 +124880,7 @@
 			</offer>
 			<offer available="true" id="45637480">
 				<price>255</price>
-				<stock_quantity>24</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668217</categoryId>
 				<name>Детская майка для девочки Бемби МК4 128 см Белая (10004021243.100)</name>
@@ -139909,7 +140413,7 @@
 			</offer>
 			<offer available="true" id="93780848">
 				<price>470</price>
-				<stock_quantity>4</stock_quantity>
+				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636535</categoryId>
 				<name>Гольф школьный детский Бемби ГФ94-100 110 см Белый</name>
