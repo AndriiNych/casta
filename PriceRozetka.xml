@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 18:09">
+<yml_catalog date="2026-12-21 20:09">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -14420,6 +14420,43 @@
 					<![CDATA[4823109668430]]></param>
 				<param name="Довжина рукава" paramid="105869" valueid="638464">
 					<![CDATA[С длинными рукавами]]></param>
+			</offer>
+			<offer available="true" id="320201965">
+				<price>299</price>
+				<price_old>380</price_old>
+				<stock_quantity>1</stock_quantity>
+				<currencyId>UAH</currencyId>
+				<categoryId>4637119</categoryId>
+				<name>Детское худи для девочки Бемби DJ286 (G00) 110 см Бежевое (35286026640.G00)</name>
+				<name_ua>Дитяче худі для дівчинки Бембі DJ286 (G00) 110 см Бежеве (35286026640.G00)</name_ua>
+				<picture>https://shop.bembi.ua/uploads/products/dj286(66)_01(g00)a.jpg</picture>
+				<vendor>Бемби</vendor>
+				<state>new</state>
+				<description>
+					<![CDATA[Свитшот универсальный свободного кроя, спущенное плечо, стильный капюшон, манжеты на рукавах, качественная и стильная печать, спереди карман - кенгуру. Ткань - тринитка.]]></description>
+				<description_ua>
+					<![CDATA[Світшот універсальний вільного крою, спущене плече, стильний капюшон, манжети на рукавах, якісний та стильний друк, спереду кишеня – кенгуру. Тканина – тринітка.]]></description_ua>
+				<article>35286026640.G00</article>
+				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
+					<![CDATA[Украина]]></param>
+				<param name="Колір" paramid="131559" valueid="1008148">
+					<![CDATA[Бежевый]]></param>
+				<param name="Зріст" paramid="131587" valueid="1013363">
+					<![CDATA[110]]></param>
+				<param name="Дитячий вік" paramid="151000" valueid="1416584">
+					<![CDATA[5 лет]]></param>
+				<param name="Код УКТ ЗЕД" paramid="82508">
+					<![CDATA[6209200000]]></param>
+				<param name="Склад" paramid="131615">
+					<![CDATA[88% хлопок, 12% полиэстер]]></param>
+				<param name="Модель для групування (МДГ)" paramid="215080">
+					<![CDATA[DJ286-G00]]></param>
+				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
+					<![CDATA[1]]></param>
+				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
+					<![CDATA[Украина]]></param>
+				<param name="EAN" paramid="26294">
+					<![CDATA[4823109668645]]></param>
 			</offer>
 			<offer available="true" id="320204365">
 				<price>349</price>
