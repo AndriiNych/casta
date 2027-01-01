@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 20:09">
+<yml_catalog date="2027-01-01 12:08">
 	<shop>
 		<name>Modern Children</name>
 		<company>ФОП Чернега Тетяна Петрівна</company>
@@ -3412,46 +3412,6 @@
 					<![CDATA[4823109608771]]></param>
 				<param name="Артикул моделі" paramid="256977">
 					<![CDATA[SHR389-Y00]]></param>
-				<param name="Кількість предметів" paramid="92802" valueid="475520">
-					<![CDATA[1]]></param>
-			</offer>
-			<offer available="true" id="236932855">
-				<price>425</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4637015</categoryId>
-				<name>Детские лосины для девочки Бемби SHR389-Y00 104 см Черные</name>
-				<name_ua>Дитячі лосини для дівчинки Бембі SHR389-Y00 104 см Чорні</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/shr389(17)_02(y00)a.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Классические утепленные лосины для девочки из коллекции <strong>Бемби</strong>. Модель отшита из шардон-интерлока. Отличный вариант для повседневной носки. Сочетается с любым верхом.</p><p><strong>Особенности</strong>:</p><ul><li>Эластичный пояс-резинка.</li><li>Лосины облегающего кроя.</li><li>Модель высокой посадки.</li><li>Утепленные лосины.</li><li>Внутренний шов.</li></ul><p><strong>Рекомендации по уходу:</strong></p><ul><li>Ручная или машинная стирка при температуре 30℃.</li><li>Использовать мягкое средство для стирки и кондиционер для белья.</li><li>Изделие должно быть вывернуто наизнанку, отсортировано по цветному принципу.</li></ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Класичні утеплені лосини для дівчинки з колекції <strong>Бембі</strong>. Модель зшита з шардон-інтерлок. Відмінний варіант для повсякденного носіння. Поєднується з будь-яким верхом.</p><p><strong>Особливості</strong>:</p><ul><li>Еластичний пояс-гумка.</li><li>Лосини облягаючого крою.</li><li>Модель високої посадки.</li><li>Утеплені лосини.</li><li>Внутрішній шов.</li></ul><p><strong>Рекомендації щодо догляду:</strong></p><ul><li>Ручне чи машинне прання за температури 30℃.</li><li>Використовувати м&#039;який засіб для прання та кондиціонер для білизни.</li><li>Виріб повинен бути вивернутий навиворіт, відсортований за кольоровим принципом.</li></ul>]]></description_ua>
-				<article>26389021739.Y00</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1008470">
-					<![CDATA[Черный]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013685">
-					<![CDATA[104]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416576">
-					<![CDATA[4 года]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209200000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[80% хлопок, 15% полиэстер, 5% эластан]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[SHR389-Y00]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="Матеріал" paramid="131573" valueid="1236383">
-					<![CDATA[Интерлок]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4823109608788]]></param>
 				<param name="Кількість предметів" paramid="92802" valueid="475520">
 					<![CDATA[1]]></param>
 			</offer>
@@ -8877,7 +8837,7 @@
 					<![CDATA[2]]></param>
 			</offer>
 			<offer available="true" id="293795938">
-				<price>57</price>
+				<price>109</price>
 				<price_old>168</price_old>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
@@ -14416,8 +14376,7 @@
 					<![CDATA[Украина]]></param>
 			</offer>
 			<offer available="true" id="318508747">
-				<price>99</price>
-				<price_old>156</price_old>
+				<price>156</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -30354,8 +30313,7 @@
 					<![CDATA[4823116434288]]></param>
 			</offer>
 			<offer available="true" id="334707355">
-				<price>128</price>
-				<price_old>232</price_old>
+				<price>232</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636911</categoryId>
@@ -30401,8 +30359,7 @@
 					<![CDATA[4823116433571]]></param>
 			</offer>
 			<offer available="true" id="334707415">
-				<price>128</price>
-				<price_old>232</price_old>
+				<price>232</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636911</categoryId>
@@ -42423,8 +42380,7 @@
 					<![CDATA[август 2022]]></param>
 			</offer>
 			<offer available="true" id="351257889">
-				<price>239</price>
-				<price_old>311</price_old>
+				<price>311</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636879</categoryId>
@@ -42467,8 +42423,7 @@
 					<![CDATA[август 2022]]></param>
 			</offer>
 			<offer available="true" id="351258225">
-				<price>165</price>
-				<price_old>215</price_old>
+				<price>215</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636943</categoryId>
@@ -43781,8 +43736,7 @@
 					<![CDATA[1]]></param>
 			</offer>
 			<offer available="true" id="355367919">
-				<price>165</price>
-				<price_old>215</price_old>
+				<price>215</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -43823,8 +43777,7 @@
 					<![CDATA[FB917-200]]></param>
 			</offer>
 			<offer available="true" id="355367925">
-				<price>165</price>
-				<price_old>215</price_old>
+				<price>215</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -61230,8 +61183,7 @@
 					<![CDATA[июль 2023]]></param>
 			</offer>
 			<offer available="true" id="390989691">
-				<price>439</price>
-				<price_old>571</price_old>
+				<price>571</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636503</categoryId>
@@ -62814,8 +62766,7 @@
 					<![CDATA[Куртки]]></param>
 			</offer>
 			<offer available="true" id="393601440">
-				<price>99</price>
-				<price_old>134</price_old>
+				<price>134</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -62875,8 +62826,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601536">
-				<price>99</price>
-				<price_old>145</price_old>
+				<price>145</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -62936,8 +62886,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601620">
-				<price>99</price>
-				<price_old>145</price_old>
+				<price>145</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -62997,8 +62946,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601632">
-				<price>99</price>
-				<price_old>156</price_old>
+				<price>156</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -63058,8 +63006,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601644">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -63113,8 +63060,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601692">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -63168,8 +63114,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601899">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -63223,8 +63168,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393601977">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -63278,8 +63222,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393602325">
-				<price>599</price>
-				<price_old>779</price_old>
+				<price>779</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636503</categoryId>
@@ -63348,8 +63291,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393602739">
-				<price>325</price>
-				<price_old>423</price_old>
+				<price>423</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
@@ -63418,8 +63360,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393602760">
-				<price>325</price>
-				<price_old>423</price_old>
+				<price>423</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636559</categoryId>
@@ -63488,8 +63429,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393603594">
-				<price>319</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -64302,8 +64242,7 @@
 					<![CDATA[Куртки]]></param>
 			</offer>
 			<offer available="true" id="393611583">
-				<price>1269</price>
-				<price_old>1650</price_old>
+				<price>1650</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668181</categoryId>
@@ -64380,8 +64319,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611589">
-				<price>1269</price>
-				<price_old>1650</price_old>
+				<price>1650</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668181</categoryId>
@@ -64455,8 +64393,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611595">
-				<price>1369</price>
-				<price_old>1780</price_old>
+				<price>1780</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668181</categoryId>
@@ -64520,8 +64457,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611682">
-				<price>529</price>
-				<price_old>688</price_old>
+				<price>688</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636567</categoryId>
@@ -64562,8 +64498,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611784">
-				<price>639</price>
-				<price_old>831</price_old>
+				<price>831</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637111</categoryId>
@@ -64636,8 +64571,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611793">
-				<price>639</price>
-				<price_old>831</price_old>
+				<price>831</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637111</categoryId>
@@ -64710,8 +64644,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393611964">
-				<price>499</price>
-				<price_old>649</price_old>
+				<price>649</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636903</categoryId>
@@ -64755,8 +64688,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612066">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -64810,8 +64742,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612069">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -64865,8 +64796,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612072">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -64920,8 +64850,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612075">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -64975,8 +64904,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612078">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>8</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -65030,8 +64958,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612081">
-				<price>89</price>
-				<price_old>113</price_old>
+				<price>113</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669759</categoryId>
@@ -65085,8 +65012,7 @@
 					<![CDATA[Трикотажные]]></param>
 			</offer>
 			<offer available="true" id="393612213">
-				<price>599</price>
-				<price_old>779</price_old>
+				<price>779</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636503</categoryId>
@@ -65141,8 +65067,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612354">
-				<price>589</price>
-				<price_old>766</price_old>
+				<price>766</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637039</categoryId>
@@ -65197,8 +65122,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612357">
-				<price>639</price>
-				<price_old>831</price_old>
+				<price>831</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637039</categoryId>
@@ -65930,8 +65854,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612594">
-				<price>529</price>
-				<price_old>688</price_old>
+				<price>688</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636575</categoryId>
@@ -65987,8 +65910,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612606">
-				<price>619</price>
-				<price_old>805</price_old>
+				<price>805</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636575</categoryId>
@@ -66046,8 +65968,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612654">
-				<price>619</price>
-				<price_old>805</price_old>
+				<price>805</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636575</categoryId>
@@ -66120,8 +66041,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612708">
-				<price>319</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -66192,8 +66112,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612732">
-				<price>399</price>
-				<price_old>519</price_old>
+				<price>519</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -66263,8 +66182,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612738">
-				<price>399</price>
-				<price_old>519</price_old>
+				<price>519</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -66334,8 +66252,7 @@
 					<![CDATA[август 2023]]></param>
 			</offer>
 			<offer available="true" id="393612744">
-				<price>399</price>
-				<price_old>519</price_old>
+				<price>519</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4637103</categoryId>
@@ -78323,8 +78240,7 @@
 					<![CDATA[февраль 2024]]></param>
 			</offer>
 			<offer available="true" id="420206412">
-				<price>259</price>
-				<price_old>365</price_old>
+				<price>365</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
@@ -78371,8 +78287,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420206427">
-				<price>259</price>
-				<price_old>365</price_old>
+				<price>365</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
@@ -78467,8 +78382,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207195">
-				<price>229</price>
-				<price_old>349</price_old>
+				<price>349</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78513,8 +78427,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207204">
-				<price>229</price>
-				<price_old>349</price_old>
+				<price>349</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78559,8 +78472,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207207">
-				<price>229</price>
-				<price_old>349</price_old>
+				<price>349</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78605,8 +78517,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207324">
-				<price>239</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78682,8 +78593,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207336">
-				<price>239</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78759,8 +78669,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207354">
-				<price>239</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78833,8 +78742,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207405">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78907,8 +78815,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207414">
-				<price>269</price>
-				<price_old>409</price_old>
+				<price>409</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -78984,8 +78891,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207423">
-				<price>269</price>
-				<price_old>409</price_old>
+				<price>409</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79058,8 +78964,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207432">
-				<price>269</price>
-				<price_old>409</price_old>
+				<price>409</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79132,8 +79037,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207441">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79179,8 +79083,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207444">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79225,8 +79128,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207450">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79300,8 +79202,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207459">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79347,8 +79248,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207462">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79393,8 +79293,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207465">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79468,8 +79367,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207471">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79542,8 +79440,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207474">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79589,8 +79486,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207477">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79635,8 +79531,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207480">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79710,8 +79605,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207489">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79757,8 +79651,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207492">
-				<price>239</price>
-				<price_old>359</price_old>
+				<price>359</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79803,8 +79696,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207504">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79850,8 +79742,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207507">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79896,8 +79787,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207510">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -79971,8 +79861,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207549">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80017,8 +79906,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207561">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80064,8 +79952,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207567">
-				<price>259</price>
-				<price_old>389</price_old>
+				<price>389</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80139,8 +80026,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207579">
-				<price>269</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80185,8 +80071,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207582">
-				<price>269</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80260,8 +80145,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207594">
-				<price>269</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80306,8 +80190,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207603">
-				<price>299</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80380,8 +80263,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207606">
-				<price>299</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80454,8 +80336,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207615">
-				<price>299</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80528,8 +80409,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207621">
-				<price>299</price>
-				<price_old>415</price_old>
+				<price>415</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80602,8 +80482,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207630">
-				<price>319</price>
-				<price_old>449</price_old>
+				<price>449</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80676,8 +80555,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207633">
-				<price>319</price>
-				<price_old>449</price_old>
+				<price>449</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80750,8 +80628,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207639">
-				<price>319</price>
-				<price_old>449</price_old>
+				<price>449</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80824,8 +80701,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207654">
-				<price>339</price>
-				<price_old>479</price_old>
+				<price>479</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80898,8 +80774,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207663">
-				<price>339</price>
-				<price_old>479</price_old>
+				<price>479</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -80972,8 +80847,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207672">
-				<price>349</price>
-				<price_old>499</price_old>
+				<price>499</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81018,8 +80892,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207675">
-				<price>349</price>
-				<price_old>499</price_old>
+				<price>499</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81064,8 +80937,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207678">
-				<price>349</price>
-				<price_old>499</price_old>
+				<price>499</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81110,8 +80982,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207687">
-				<price>369</price>
-				<price_old>529</price_old>
+				<price>529</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81156,8 +81027,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207693">
-				<price>279</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81203,8 +81073,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207699">
-				<price>279</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81250,8 +81119,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207708">
-				<price>279</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81297,8 +81165,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207714">
-				<price>279</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81344,8 +81211,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207720">
-				<price>309</price>
-				<price_old>439</price_old>
+				<price>439</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81391,8 +81257,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207726">
-				<price>309</price>
-				<price_old>439</price_old>
+				<price>439</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81438,8 +81303,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207729">
-				<price>309</price>
-				<price_old>439</price_old>
+				<price>439</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81512,8 +81376,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207732">
-				<price>309</price>
-				<price_old>439</price_old>
+				<price>439</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81559,8 +81422,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207738">
-				<price>309</price>
-				<price_old>439</price_old>
+				<price>439</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81606,8 +81468,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207744">
-				<price>329</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81653,8 +81514,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207756">
-				<price>329</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -81700,8 +81560,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420207789">
-				<price>259</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83752,8 +83611,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208296">
-				<price>209</price>
-				<price_old>339</price_old>
+				<price>339</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83798,8 +83656,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208302">
-				<price>209</price>
-				<price_old>339</price_old>
+				<price>339</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83844,8 +83701,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208383">
-				<price>229</price>
-				<price_old>379</price_old>
+				<price>379</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83890,8 +83746,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208422">
-				<price>229</price>
-				<price_old>379</price_old>
+				<price>379</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83936,8 +83791,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208434">
-				<price>239</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -83982,8 +83836,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208440">
-				<price>239</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -84028,8 +83881,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208446">
-				<price>239</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -84074,8 +83926,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208452">
-				<price>239</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -84120,8 +83971,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208458">
-				<price>239</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636927</categoryId>
@@ -84166,8 +84016,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208461">
-				<price>479</price>
-				<price_old>739</price_old>
+				<price>739</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84216,8 +84065,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208491">
-				<price>479</price>
-				<price_old>739</price_old>
+				<price>739</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84266,8 +84114,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208509">
-				<price>479</price>
-				<price_old>739</price_old>
+				<price>739</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84472,8 +84319,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208692">
-				<price>419</price>
-				<price_old>589</price_old>
+				<price>589</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84553,8 +84399,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208737">
-				<price>439</price>
-				<price_old>629</price_old>
+				<price>629</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84604,8 +84449,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208740">
-				<price>439</price>
-				<price_old>629</price_old>
+				<price>629</price>
 				<stock_quantity>12</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84655,8 +84499,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208752">
-				<price>439</price>
-				<price_old>629</price_old>
+				<price>629</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84706,8 +84549,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208758">
-				<price>439</price>
-				<price_old>629</price_old>
+				<price>629</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84757,8 +84599,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208761">
-				<price>439</price>
-				<price_old>629</price_old>
+				<price>629</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84808,8 +84649,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208836">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84860,8 +84700,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208851">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84941,8 +84780,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208857">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -84993,8 +84831,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208863">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -85074,8 +84911,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208914">
-				<price>639</price>
-				<price_old>899</price_old>
+				<price>899</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -85125,8 +84961,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208920">
-				<price>639</price>
-				<price_old>899</price_old>
+				<price>899</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -85176,8 +85011,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208926">
-				<price>679</price>
-				<price_old>959</price_old>
+				<price>959</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -85227,8 +85061,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208929">
-				<price>679</price>
-				<price_old>959</price_old>
+				<price>959</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -85278,8 +85111,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420208935">
-				<price>679</price>
-				<price_old>959</price_old>
+				<price>959</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668289</categoryId>
@@ -89063,8 +88895,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209472">
-				<price>349</price>
-				<price_old>489</price_old>
+				<price>489</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89109,8 +88940,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209475">
-				<price>349</price>
-				<price_old>489</price_old>
+				<price>489</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89156,8 +88986,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209481">
-				<price>349</price>
-				<price_old>489</price_old>
+				<price>489</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89203,8 +89032,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209697">
-				<price>349</price>
-				<price_old>489</price_old>
+				<price>489</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89250,8 +89078,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209736">
-				<price>349</price>
-				<price_old>489</price_old>
+				<price>489</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89297,8 +89124,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209781">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89375,8 +89201,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209787">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89421,8 +89246,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209793">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89499,8 +89323,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209799">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89545,8 +89368,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209805">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635631</categoryId>
@@ -89623,8 +89445,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209877">
-				<price>309</price>
-				<price_old>459</price_old>
+				<price>459</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636807</categoryId>
@@ -89937,8 +89758,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420209973">
-				<price>499</price>
-				<price_old>709</price_old>
+				<price>709</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636879</categoryId>
@@ -92753,8 +92573,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213555">
-				<price>599</price>
-				<price_old>859</price_old>
+				<price>859</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636903</categoryId>
@@ -92797,8 +92616,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213561">
-				<price>599</price>
-				<price_old>859</price_old>
+				<price>859</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636903</categoryId>
@@ -92841,8 +92659,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213564">
-				<price>599</price>
-				<price_old>859</price_old>
+				<price>859</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636903</categoryId>
@@ -92885,8 +92702,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213567">
-				<price>599</price>
-				<price_old>859</price_old>
+				<price>859</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636903</categoryId>
@@ -92929,8 +92745,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213570">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -92975,8 +92790,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213579">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93021,8 +92835,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213585">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93067,8 +92880,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213588">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93113,8 +92925,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213594">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93159,8 +92970,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213597">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93205,8 +93015,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213603">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93251,8 +93060,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213606">
-				<price>209</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93297,8 +93105,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213615">
-				<price>469</price>
-				<price_old>659</price_old>
+				<price>659</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93343,8 +93150,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213624">
-				<price>469</price>
-				<price_old>659</price_old>
+				<price>659</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93389,8 +93195,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213630">
-				<price>459</price>
-				<price_old>649</price_old>
+				<price>649</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93435,8 +93240,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213642">
-				<price>459</price>
-				<price_old>649</price_old>
+				<price>649</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93481,8 +93285,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213645">
-				<price>459</price>
-				<price_old>649</price_old>
+				<price>649</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93553,8 +93356,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213654">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>24</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93599,8 +93401,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213666">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93671,8 +93472,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213669">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>19</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93717,8 +93517,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213675">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93763,8 +93562,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213678">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93835,8 +93633,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213681">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>17</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93881,8 +93678,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213687">
-				<price>499</price>
-				<price_old>699</price_old>
+				<price>699</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93953,8 +93749,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213690">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>16</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -93999,8 +93794,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213693">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>15</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94071,8 +93865,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213696">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94117,8 +93910,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213699">
-				<price>519</price>
-				<price_old>729</price_old>
+				<price>729</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94189,8 +93981,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213726">
-				<price>499</price>
-				<price_old>769</price_old>
+				<price>769</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94263,8 +94054,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213735">
-				<price>499</price>
-				<price_old>769</price_old>
+				<price>769</price>
 				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94337,8 +94127,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213741">
-				<price>499</price>
-				<price_old>769</price_old>
+				<price>769</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94411,8 +94200,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213744">
-				<price>499</price>
-				<price_old>769</price_old>
+				<price>769</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94485,8 +94273,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213747">
-				<price>499</price>
-				<price_old>769</price_old>
+				<price>769</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94559,8 +94346,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213762">
-				<price>519</price>
-				<price_old>799</price_old>
+				<price>799</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -94633,8 +94419,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213765">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -94681,8 +94466,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213771">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -94755,8 +94539,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213774">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -94829,8 +94612,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213780">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -94903,8 +94685,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213786">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -94977,8 +94758,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213789">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95025,8 +94805,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213792">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95099,8 +94878,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213795">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95173,8 +94951,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213801">
-				<price>119</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95247,8 +95024,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213819">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95293,8 +95069,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213822">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95339,8 +95114,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213825">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95385,8 +95159,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213831">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95431,8 +95204,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213846">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95477,8 +95249,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213849">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95523,8 +95294,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213855">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95597,8 +95367,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213861">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95643,8 +95412,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213864">
-				<price>159</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95689,8 +95457,7 @@
 					<![CDATA[март 2024]]></param>
 			</offer>
 			<offer available="true" id="420213897">
-				<price>139</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95763,8 +95530,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213909">
-				<price>139</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95811,8 +95577,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213915">
-				<price>139</price>
-				<price_old>239</price_old>
+				<price>239</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95885,8 +95650,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213933">
-				<price>159</price>
-				<price_old>279</price_old>
+				<price>279</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -95959,8 +95723,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213942">
-				<price>159</price>
-				<price_old>279</price_old>
+				<price>279</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96033,8 +95796,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213945">
-				<price>159</price>
-				<price_old>279</price_old>
+				<price>279</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96081,8 +95843,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213951">
-				<price>159</price>
-				<price_old>279</price_old>
+				<price>279</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96155,8 +95916,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213960">
-				<price>159</price>
-				<price_old>279</price_old>
+				<price>279</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96229,8 +95989,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213969">
-				<price>169</price>
-				<price_old>299</price_old>
+				<price>299</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96303,8 +96062,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213972">
-				<price>169</price>
-				<price_old>299</price_old>
+				<price>299</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96351,8 +96109,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213978">
-				<price>169</price>
-				<price_old>299</price_old>
+				<price>299</price>
 				<stock_quantity>9</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -96425,8 +96182,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="420213981">
-				<price>169</price>
-				<price_old>299</price_old>
+				<price>299</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -101463,80 +101219,6 @@
 				<param name="Керування новою колекцією" paramid="248698" valueid="4632468">
 					<![CDATA[апрель 2024]]></param>
 			</offer>
-			<offer available="true" id="426490494">
-				<price>650</price>
-				<stock_quantity>1</stock_quantity>
-				<currencyId>UAH</currencyId>
-				<categoryId>4646072</categoryId>
-				<name>Детский человечек для новорожденной девочки Бемби KB201-33F 74 см Розовый (03201701134.33F)</name>
-				<name_ua>Дитячий чоловічок для новонародженої дівчинки Бембі KB201-33F 74 см Рожевий (03201701134.33F)</name_ua>
-				<picture>https://shop.bembi.ua/uploads/products/kb201(11)_03(33f)a.jpg</picture>
-				<vendor>Бемби</vendor>
-				<state>new</state>
-				<description>
-					<![CDATA[<p>Детский человечек от украинского бренда <strong>Бемби</strong> выполнен из мягкого 100% хлопка. Удобный крой не сковывает детских движений и дарит чувство комфорта. Практичная модель отлична подходит для сна или прогулок.</p>
-<p><strong>Детали:</strong></p>
-<ul>
-<li>Состав: 100% хлопок</li>
-<li>Мягкая и приятная на ощупь ткань интерлок</li>
-<li>Застегивается на кнопки между ног и на плечах</li>
-<li>Длинные рукава с манжетами</li>
-<li>Спереди нежный принт</li>
-</ul>
-<p><strong>Рекомендации по уходу:</strong></p>
-<ul>
-<li>Машинная стирка при температуре 30°С</li>
-<li>Не сушить в сушильной машине</li>
-<li>Не отбеливать</li>
-<li>Не подвергать химической чистке</li>
-</ul>]]></description>
-				<description_ua>
-					<![CDATA[<p>Дитячий чоловічок від українського бренду <strong>Бембі</strong> виконаний з м&#039;якої 100% бавовни. Зручний крій не сковує дитячих рухів і дарує відчуття комфорту. Практична модель відмінно підходить для сну або прогулянок.</p>
-<p><strong>Деталі:</strong></p>
-<ul>
-<li>Склад: 100% бавовна</li>
-<li>М&#039;яка і приємна на дотик тканина інтерлок</li>
-<li>Застібається на кнопки між ніг і на плечах</li>
-<li>Довгі рукави з манжетами</li>
-<li>Спереду ніжний принт</li>
-</ul>
-<p><strong>Рекомендації з догляду:</strong></p>
-<ul>
-<li>Машинне прання за температури 30°С</li>
-<li>Не сушити в сушильній машині</li>
-<li>Не вибілювати</li>
-<li>Не піддавати хімічному чищенню</li>
-</ul>]]></description_ua>
-				<article>03201701134.33F</article>
-				<param name="Країна-виробник товару" paramid="98900" valueid="544338">
-					<![CDATA[Украина]]></param>
-				<param name="Колір" paramid="131559" valueid="1479504">
-					<![CDATA[Темный коралловый]]></param>
-				<param name="Зріст" paramid="131587" valueid="1013055">
-					<![CDATA[74]]></param>
-				<param name="Стать" paramid="144168" valueid="1355336">
-					<![CDATA[Для девочек]]></param>
-				<param name="Дитячий вік" paramid="151000" valueid="1416520">
-					<![CDATA[9 месяцев]]></param>
-				<param name="Код УКТ ЗЕД" paramid="82508">
-					<![CDATA[6209200000]]></param>
-				<param name="Склад" paramid="131615">
-					<![CDATA[100% хлопок]]></param>
-				<param name="Модель для групування (МДГ)" paramid="215080">
-					<![CDATA[KB201-33F]]></param>
-				<param name="Кількість вантажних місць" paramid="72961" valueid="311769">
-					<![CDATA[1]]></param>
-				<param name="Країна реєстрації бренда" paramid="87790" valueid="429058">
-					<![CDATA[Украина]]></param>
-				<param name="EAN" paramid="26294">
-					<![CDATA[4824045003729]]></param>
-				<param name="Артикул моделі" paramid="256977">
-					<![CDATA[KB201-33F]]></param>
-				<param name="Кількість предметів" paramid="92802" valueid="475520">
-					<![CDATA[1]]></param>
-				<param name="Керування новою колекцією" paramid="248698" valueid="4632468">
-					<![CDATA[апрель 2024]]></param>
-			</offer>
 			<offer available="true" id="426490509">
 				<price>699</price>
 				<stock_quantity>16</stock_quantity>
@@ -101599,8 +101281,7 @@
 					<![CDATA[апрель 2024]]></param>
 			</offer>
 			<offer available="true" id="430959023">
-				<price>449</price>
-				<price_old>624</price_old>
+				<price>624</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668181</categoryId>
@@ -101650,8 +101331,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959026">
-				<price>449</price>
-				<price_old>624</price_old>
+				<price>624</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668181</categoryId>
@@ -101797,8 +101477,7 @@
 					<![CDATA[Рубашки]]></param>
 			</offer>
 			<offer available="true" id="430959173">
-				<price>769</price>
-				<price_old>1129</price_old>
+				<price>1129</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636391</categoryId>
@@ -101880,8 +101559,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959191">
-				<price>849</price>
-				<price_old>1246</price_old>
+				<price>1246</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636391</categoryId>
@@ -101963,8 +101641,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959218">
-				<price>849</price>
-				<price_old>1246</price_old>
+				<price>1246</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636391</categoryId>
@@ -103963,8 +103640,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959542">
-				<price>279</price>
-				<price_old>393</price_old>
+				<price>393</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -104009,8 +103685,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959560">
-				<price>329</price>
-				<price_old>452</price_old>
+				<price>452</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -104055,8 +103730,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959563">
-				<price>329</price>
-				<price_old>452</price_old>
+				<price>452</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -104101,8 +103775,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959581">
-				<price>329</price>
-				<price_old>452</price_old>
+				<price>452</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636407</categoryId>
@@ -104147,8 +103820,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430959611">
-				<price>479</price>
-				<price_old>668</price_old>
+				<price>668</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636383</categoryId>
@@ -105324,8 +104996,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960091">
-				<price>479</price>
-				<price_old>672</price_old>
+				<price>672</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105370,8 +105041,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960094">
-				<price>479</price>
-				<price_old>672</price_old>
+				<price>672</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105416,8 +105086,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960100">
-				<price>479</price>
-				<price_old>672</price_old>
+				<price>672</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105462,8 +105131,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960106">
-				<price>479</price>
-				<price_old>672</price_old>
+				<price>672</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105508,8 +105176,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960109">
-				<price>529</price>
-				<price_old>735</price_old>
+				<price>735</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105554,8 +105221,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960112">
-				<price>529</price>
-				<price_old>735</price_old>
+				<price>735</price>
 				<stock_quantity>2</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105600,8 +105266,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960115">
-				<price>529</price>
-				<price_old>735</price_old>
+				<price>735</price>
 				<stock_quantity>3</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105646,8 +105311,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960118">
-				<price>529</price>
-				<price_old>735</price_old>
+				<price>735</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105692,8 +105356,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960136">
-				<price>549</price>
-				<price_old>767</price_old>
+				<price>767</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105738,8 +105401,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960139">
-				<price>549</price>
-				<price_old>767</price_old>
+				<price>767</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -105784,8 +105446,7 @@
 					<![CDATA[май 2024]]></param>
 			</offer>
 			<offer available="true" id="430960142">
-				<price>549</price>
-				<price_old>767</price_old>
+				<price>767</price>
 				<stock_quantity>4</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636431</categoryId>
@@ -120913,7 +120574,7 @@
 			</offer>
 			<offer available="true" id="455479659">
 				<price>145</price>
-				<stock_quantity>43</stock_quantity>
+				<stock_quantity>42</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-слипы для мальчика Бемби TR5-W00 80 см Светло-серые (22005011035.W00)</name>
@@ -123110,7 +122771,7 @@
 			</offer>
 			<offer available="true" id="455480264">
 				<price>230</price>
-				<stock_quantity>7</stock_quantity>
+				<stock_quantity>6</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4668265</categoryId>
 				<name>Детские трусы-боксеры для мальчика Бемби TR46-Y00 128 см Черные (22046011043.Y00)</name>
@@ -132206,7 +131867,7 @@
 			</offer>
 			<offer available="true" id="467791189">
 				<price>735</price>
-				<stock_quantity>23</stock_quantity>
+				<stock_quantity>22</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4635623</categoryId>
 				<name>Детское боди-платье для новорожденных девочек Бемби BD222-200 62 см Молочное (01222727432.200)</name>
@@ -136295,8 +135956,7 @@
 					<![CDATA[апрель 2025]]></param>
 			</offer>
 			<offer available="true" id="502460009">
-				<price>139</price>
-				<price_old>229</price_old>
+				<price>229</price>
 				<stock_quantity>8</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136343,8 +136003,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460049">
-				<price>139</price>
-				<price_old>229</price_old>
+				<price>229</price>
 				<stock_quantity>7</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136391,8 +136050,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460084">
-				<price>159</price>
-				<price_old>259</price_old>
+				<price>259</price>
 				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136439,8 +136097,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460129">
-				<price>159</price>
-				<price_old>259</price_old>
+				<price>259</price>
 				<stock_quantity>29</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136487,8 +136144,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460159">
-				<price>199</price>
-				<price_old>319</price_old>
+				<price>319</price>
 				<stock_quantity>32</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136535,8 +136191,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460164">
-				<price>199</price>
-				<price_old>319</price_old>
+				<price>319</price>
 				<stock_quantity>38</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136583,8 +136238,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460174">
-				<price>199</price>
-				<price_old>319</price_old>
+				<price>319</price>
 				<stock_quantity>28</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136631,8 +136285,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460179">
-				<price>199</price>
-				<price_old>319</price_old>
+				<price>319</price>
 				<stock_quantity>34</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136679,8 +136332,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460199">
-				<price>199</price>
-				<price_old>319</price_old>
+				<price>319</price>
 				<stock_quantity>28</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136727,8 +136379,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460219">
-				<price>219</price>
-				<price_old>339</price_old>
+				<price>339</price>
 				<stock_quantity>30</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136775,8 +136426,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460224">
-				<price>219</price>
-				<price_old>339</price_old>
+				<price>339</price>
 				<stock_quantity>34</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136823,8 +136473,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460239">
-				<price>219</price>
-				<price_old>339</price_old>
+				<price>339</price>
 				<stock_quantity>29</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136871,8 +136520,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460244">
-				<price>199</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136919,8 +136567,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460254">
-				<price>199</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>12</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -136967,8 +136614,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460279">
-				<price>199</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137015,8 +136661,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460299">
-				<price>199</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137063,8 +136708,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460319">
-				<price>199</price>
-				<price_old>329</price_old>
+				<price>329</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137111,8 +136755,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460334">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137159,8 +136802,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460339">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137207,8 +136849,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460359">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137255,8 +136896,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460374">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>13</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137303,8 +136943,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460394">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>10</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137351,8 +136990,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460399">
-				<price>229</price>
-				<price_old>369</price_old>
+				<price>369</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137399,8 +137037,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460404">
-				<price>249</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>5</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137447,8 +137084,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460414">
-				<price>249</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>20</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -137495,8 +137131,7 @@
 					<![CDATA[Велосипедки]]></param>
 			</offer>
 			<offer available="true" id="502460439">
-				<price>249</price>
-				<price_old>399</price_old>
+				<price>399</price>
 				<stock_quantity>1</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4636959</categoryId>
@@ -139661,7 +139296,7 @@
 			</offer>
 			<offer available="true" id="507927969">
 				<price>170</price>
-				<stock_quantity>27</stock_quantity>
+				<stock_quantity>26</stock_quantity>
 				<currencyId>UAH</currencyId>
 				<categoryId>4669777</categoryId>
 				<name>Детская повязка на голову для девочки Бемби GU114-200 44 Молочная (30114027417.200)</name>
